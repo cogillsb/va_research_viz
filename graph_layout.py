@@ -1,6 +1,7 @@
 """Node/edge construction for the tripartite cluster graph (streamlit-agraph)."""
 from __future__ import annotations
 
+import math
 import re
 import textwrap
 
@@ -16,6 +17,7 @@ BIN_STYLE = {
     "human":    dict(noun="human studies",    legend="Non-Clinical Human VA Study Clusters",  fill="#1d6fa4", border="#4a90d9"),
     "clinical": dict(noun="clinical studies", legend="Clinical VA Study Clusters",            fill="#177a5e", border="#1fad80"),
     "animal":   dict(noun="animal studies",   legend="Non-Clinical Animal VA Study Clusters", fill="#7a4fb5", border="#a47dd6"),
+    "non_va":   dict(noun="non-VA studies",   legend="Non-VA Study Clusters",                 fill="#696969", border="#a9a9a9"),
 }
 
 
@@ -28,7 +30,7 @@ def _node(row, bin_name: str, x: float, y: float) -> Node:
     style = BIN_STYLE[bin_name]
     size = _node_size(row)
     cluster_id = str(row["Cluster"])
-    cluster_id_match = re.search(r"\(Cluster\s+(\d+)\)\s*$", cluster_id)
+    cluster_id_match = re.search(r"\(Cluster\s+(\d+)", cluster_id)
     label = cluster_id_match.group(1) if cluster_id_match else cluster_id
     font = {"size": FONT_SIZE}
     if bin_name == "human":
@@ -61,13 +63,20 @@ def _place_nodes(df_nodes: pd.DataFrame) -> list[Node]:
     # Reserve extra room for node size, font height, and the negative vadjust.
     human_rows = df_nodes[df_nodes["Bin"] == "human"]
     x_cursor = 0
+    human_max_size = 0
     for idx, (_, row) in enumerate(human_rows.iterrows()):
         sz = _node_size(row)
+        human_max_size = max(human_max_size, sz)
         x = x_cursor + sz
         y = 0 if idx % 2 == 0 else -200
         nodes.append(_node(row, "human", x, y))
         x_cursor = x + sz + GAP
     row_end = x_cursor
+
+    # Non-VA: arrange nodes around a circle above the human row.
+    non_va_rows = df_nodes[df_nodes["Bin"] == "non_va"]
+    non_va_count = len(non_va_rows)
+
 
     # Clinical / animal: diagonal cascades below the human row.
     # Clinical starts at the left and steps right, animal starts at the
@@ -92,6 +101,28 @@ def _place_nodes(df_nodes: pd.DataFrame) -> list[Node]:
         for node in nodes:
             node.x -= center_x
             node.y -= center_y
+        print(center_x)
+        print(center_y)
+
+    if non_va_count:
+        max_size = max(_node_size(row) for _, row in non_va_rows.iterrows())
+        radius = (
+            (max_size * 2 + GAP) / (2 * math.sin(math.pi / non_va_count))
+            if non_va_count > 1
+            else 0
+        )
+        #center_x = row_end / 2
+        #center_y = -(radius + max_size + human_max_size + GAP)
+
+        #center_x = row_end/2
+        #center_y = -radius
+        for idx, (_, row) in enumerate(non_va_rows.iterrows()):
+            angle = -math.pi / 2 + 2 * math.pi * idx / non_va_count
+            x = center_x + radius * math.cos(angle)
+            y = center_y + radius * math.sin(angle)
+            nodes.append(_node(row, "non_va", x, y))
+
+
     return nodes
 
 
@@ -100,9 +131,14 @@ def build_graph(df_nodes: pd.DataFrame, df_edges: pd.DataFrame, top_edge_frac: f
 
     Only the strongest `top_edge_frac` of edges (by citation count) are drawn.
     """
+    #df_nodes = df_nodes[df_nodes.Bin!='non_va']
+    #df_edges = df_edges[(df_edges.Source_cluster.isin(df_nodes.Cluster.values)) & (df_edges.Target_cluster.isin(df_nodes.Cluster.values))]
+    
+    df_nodes.sort_values(by=['Bin', 'count'], inplace=True)
     nodes = _place_nodes(df_nodes)
 
     keep = df_edges.nlargest(int(len(df_edges) * top_edge_frac), "count")
+    #keep = df_edges.copy()
     edges = []
     for _, r in keep.iterrows():
         source = str(r["Source_cluster"])

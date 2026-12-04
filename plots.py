@@ -33,6 +33,7 @@ def plot_cluster_timeline(
         "clinical": "rgba(23, 122, 94, 0.5)",
         "human": "rgba(29, 111, 184, 0.5)",
         "animal": "rgba(122, 79, 181, 0.5)",
+        "non_va": "rgb(105, 105, 105)"
     }
     default_color = "#64748b"
 
@@ -41,8 +42,11 @@ def plot_cluster_timeline(
     df = df_studies.copy()
     df["BreakthruCluster"] = df["BreakthruCluster"].astype(str).str.replace(r"(?is)<citations>.*?(?:<citations/>|</citations>)", "", regex=True)
     df["Cluster"] = df["Cluster"].astype(str)
+    #df =  df[df.Bin != 'non_va']
+    
     df["Bin"] = df["Bin"].astype(str).str.lower()
     df["t"] = _fractional_year(df["Date"])
+
 
     # Largest breakthrough clusters first (top lane = biggest lane).
     breakthrough_clusters = df["BreakthruCluster"].value_counts().index.to_list()
@@ -56,19 +60,28 @@ def plot_cluster_timeline(
                             last_year=("Years", "max"),
                         ) 
                       .reset_index())   
+   
     point_clusters["y"] = point_clusters["BreakthruCluster"].map(lane)
     cluster_y = point_clusters.set_index("Cluster")["y"].to_dict()
 
     point_clusters["plot_y"] = point_clusters["y"].astype(float)
-
+    #for _, cluster_points in point_clusters.groupby("BreakthruCluster", sort=False):
+        #if len(cluster_points) > 1:
+         #   ordered_indices = cluster_points.sort_values(
+          #      ["t", "Cluster", "Bin"], kind="stable"
+          #  ).index
+           # point_clusters.loc[ordered_indices, "plot_y"] += np.linspace(
+            #    -0.5, 0.5, len(ordered_indices)
+            #)
 
     
     fig = go.FigureWidget()
 
    # Citation edges between study clusters, anchored at their median dates.
     anchors = df.groupby("Cluster")["t"].median()
-
-    e = df_edges.nlargest(int(len(df_edges) * .3), "count")
+    df_edges = df_edges[(df_edges.Source_cluster.isin(point_clusters.Cluster.values)) & (df_edges.Target_cluster.isin(point_clusters.Cluster.values)) ]
+    max_edges = max(10, int(len(df_edges) * .3))
+    e = df_edges.nlargest(max_edges, "count")
     neighbors = []
     for edge_index, r in e.iterrows():
         s, t = r["Source_cluster"], r["Target_cluster"]
@@ -131,7 +144,7 @@ def plot_cluster_timeline(
             )
         )  
      
-    for bin_name in ("clinical", "human", "animal"):
+    for bin_name in ("clinical", "human", "animal", "non_va"):
         points = point_clusters[point_clusters["Bin"] == bin_name]
         customdata = points[
             ["Cluster", "BreakthruCluster", "Bin", "n", "first_year", "last_year"]
@@ -211,7 +224,7 @@ def plot_cluster_timeline(
     step = max(1, int(round(span / 8)))
     tick_years = np.arange(y_min, y_max + 1, step)
     fig.update_layout(
-        template="plotly_dark",
+        #template="plotly_dark",
         height=max(420, 90 * len(breakthrough_clusters) + 150),
         margin={"l": 20, "r": 20, "t": 70, "b": 90},
         hovermode="closest",
@@ -239,12 +252,14 @@ def plot_cluster_timeline(
                 f"# {textwrap.fill(c, width=44, subsequent_indent='  ').replace(chr(10), '<br>')}"
                 for c in breakthrough_clusters
             ],
+            "tickfont":{'size':16, 'color':'black'},
             "range": [-1, (len(breakthrough_clusters) - 1) * 2 + 1],
             "showgrid": False,
             "zeroline": False,
             "side": "right",
         },
         showlegend=True,
+        clickmode="event+select"
     )
     return fig
 
@@ -262,6 +277,8 @@ def plot_landmark_timeline(
     at their median date.
     """
     df = df.copy()
+    df = df[df.Bin!='non_va']
+
     df["Date"] = pd.to_datetime(df["Date"], errors="coerce")
     df = df.dropna(subset=["Date"]).sort_values("Date")
     if df.empty:
@@ -279,7 +296,8 @@ def plot_landmark_timeline(
 
     levels = np.tile([-1, 1], int(np.ceil(len(dates) / 2)))[: len(dates)]
 
-    fig, ax = plt.subplots(figsize=(14, max(10, 1.4 * len(dates) + 2)))
+    label_lines = sum(label.count("\n") + 1 for label in labels)
+    fig, ax = plt.subplots(figsize=(14, max(10, 0.7 * label_lines + 2)))
     ax.axvline(0, color="black", lw=1.5)
     ax.scatter(np.zeros(len(dates)), dates, s=50, zorder=3, color="red")
     for date, label, side in zip(dates, labels, levels):
@@ -287,7 +305,7 @@ def plot_landmark_timeline(
             FancyArrowPatch(
                 (0, date), (side, date),
                 arrowstyle="-",
-                connectionstyle=f"arc3,rad={0.18 * side}",
+                #connectionstyle=f"arc3,rad={0.18 * side}",
                 transform=ax.transData,
                 linestyle="--",
                 color="#6b7280",
