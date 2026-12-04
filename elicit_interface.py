@@ -47,9 +47,9 @@ def elicit_search(term: str, poll_seconds: int = 5, timeout: int = 1800) -> str:
                 answer = answer or ev["text"]  # agent needs input; return its question
  
         if page["status"] == "failed":
-            raise RuntimeError(f"Elicit session {session_id} failed")
+            return [], f"Elicit session {session_id} failed"
         if page["status"] == "pausedForInsufficientQuota":
-            raise RuntimeError(f"Elicit session {session_id} paused: out of quota")
+            return [], f"Elicit session {session_id} paused: out of quota"
         if page["status"] == "completed" and answer:
             entries = []
             items = re.split(r"\b\d+\.\s*", answer)
@@ -59,7 +59,7 @@ def elicit_search(term: str, poll_seconds: int = 5, timeout: int = 1800) -> str:
                     entries.append(entry)
                 if len(entries) == 10:
                     break
-            return entries
+            return entries, "success"
         time.sleep(poll_seconds)
  
-    raise TimeoutError(f"Elicit session {session_id} timed out")
+    return [], f"Elicit session {session_id} timed out"
