@@ -224,6 +224,8 @@ def plot_cluster_timeline(
     step = max(1, int(round(span / 8)))
     tick_years = np.arange(y_min, y_max + 1, step)
     fig.update_layout(
+        plot_bgcolor="white",
+        paper_bgcolor="white",
         #template="plotly_dark",
         height=max(420, 90 * len(breakthrough_clusters) + 150),
         margin={"l": 20, "r": 20, "t": 70, "b": 90},
