@@ -1,1574 +1,1640 @@
 Author
-Melanie R Jay
-Shoko Sawano
-Mokshad Gaonkar
-Ferenc G Rick
-Kyungah Im
-J D Kaunitz
-Dragos Vinereanu
-Javier A Valle
-Paul Burton
-Quinn S Wells
-Bruce Neal
-Christopher M Cirnigliaro
-Bela Merkely
-Stavroula A Paschou
-Wael Ghaly
-Craig W Lindsley
-Jared A Weis
-Jennifer S Lee
-Mark Tripputi
-Peter Noseworthy
-Andrew P Ambrosy
-Robert Plumley
-Khaled Draghmeh
-Kelly Cooper-Cox
-Jiemin Liu
-Vasilios Papademetriou
-Angela Y Tong
-Medhi Wangpaichitr
-Supriya Sridhar
-R R Henry
-Claire J Hoogendoorn
-Hidekazu Tsukamoto
-Diane Rybacki
-Michael Mauer
-Anoop Kumar
-Nicole M Butera
-Lucas M Donovan
-Sara J Cromer
-Masafumi Kitakaze
-Takuya Inoue
-Lee M Kaplan
-Jon Clardy
-Elizabeth M Bauer
-Michel Jadoul
-Masako Abney
-Jincheng Shen
-Chung-Yi Tseng
-Elvira D'Andrea
-Elliot Sternthal
-William L Lowe
-Sydney E Hartsell
-Jan Belohlavek
-Joanne C Beer
-Phyllis M Thangaraj
-John R Koethe
-Themistocles L Assimes
-Jonathan D Kaunitz
-Mabel Lopez
-Xiaoxin X Wang
-Maria Vera-Nunez
-Kevin Niswender
-Andrew V Schally
-Omar Santana-Sánchez
-Digavalli V Sivarao
-Emily E Cole
-June Zhou
-Julio Lopez
-Jacy L Kubik
-Russell L Rothman
-John R Marler
-Faramarz Ismail-Beigi
-Nguyet T Nguyen
-Tammy Lo
-Nikolaos Perakakis
-Rehana Akter
-Robert J Temple
-Dan Eisenberg
-Allan I Pack
-Joseph V Bonventre
-Jill P Crandall
-Noor Abdulhameed
-Arivarasu N Anbazhagan
-Kathryn Hurren
-David M Nathan
-Suzanne Craft
-Michael J Barry
-Catarina Vale
-Chung-Chou H Chang
-Gyorgy Baffy
-Sundararajan Mahalingam
-Konstantinos N Aronis
-Amy C Justice
-Ariel Freedman
-Joao Pedro Ferreira
-Joseph M Zmuda
-Elizabeth Selvin
-RuiJun Chen
-Robert Henry
-Sergey N Tereshchenko
-Matthew R Moll
-Stephen D Wiviott
-William B Feldman
-Karen Servilla
-Dustin Mayfield
-Michelle Lee
-Christopher Hupfeld
-Brian Claggett
-Ron Bouchard
-Debra Benator
-Joachim H Ix
-Mary Ganguli
-Jose R Gonzalez-Juanatey
-Dennis T Villareal
-Walid F Gellad
-Fei Ye
-Taeho Greg Rhee
-Rohit Patel
-Morgan E Grams
-Ponni Perumalswami
-Maureen Gannon
-Sara Reiss
-Korri S Hershenhouse
-Tami Wolden-Hanson
-John E McGeary
-Peter N Peduzzi
-Medha Priyadarshini
-Jay Giri
-Orlando M Gutiérrez
-Jason D Downey
-Leo Berger
-Sanket S Dhruva
-Jason Lin
-Jorge L Gamboa
-Martin B Leon
-Ryan M Sumrell
-Maryrose P Sullivan
-Chelsea E Hawley
-Nsikak R Ekanem
-Severine Bompoint
-João Pedro Ferreira
-Bärbel Rohrer
-Bijan Pesaran
-Augustine Takyi
-Angela Radulescu
-Scott Thomson
-Richard M O'Brien
-Nirav Patel
-Melissa A Simon
-Dae Hyun Kim
-Calvin Eng
-Dawn C Newcomb
-Tomasz Jurga
-Heather M Gilmartin
-Maria L Golson
-Michael F McLemore
-Timothy E Reddy
-Drew A Rideout
-Stefano Taddei
-James C Fang
-Yanwen Xu
-Omar Mesarwi
-C E Pothier
-Andrea L Cherrington
-Xiaodong Zhu
-Balvindar Singh
-James L Januzzi
-Paola Portillo-Sanchez
-Christoph Wanner
-Matvey Goldberg
-Tae Kon Kim
-Frank B Hu
-Gary C Curhan
-Robert E Boucher
-Gary D Foster
-Perry Taylor
-Tzvetana Katova
-Marlene A Wilson
-Yu-Xiao Yang
-Peter D Guarino
-Ron C Hoogeveen
-Grace M Meers
-Gurkirat S Brar
-Scott J Belsley
-Jason M Samuels
-Andrew R Zullo
-Reina Armamento-Villareal
-Xianzhong Ding
-Brian E Cade
-Susan Wolver
-William Aronson
-John M Canty
-Jennie Young
-Allison Carilli
-Vilmundur Gudnason
-Cong Guo
-Nathorn Chaiyakunapruk
-Deepak L Bhatt
-Benjamin M Scirica
-Rama D Gangula
-Wolfram Doehner
-Patricia Underwood
-Aoife Iaria
-Christopher T Rentsch
-Robert A Adler
-Bruno Guerci
-Sunil Verma
-Jing Wu
-Adriana Hung
-Taneem Amin
-Stephen J Freedland
-Spencer C Harris
-Denis G Baskin
-Ulrica Wilderäng
-Debra L Waters
-Filippos Anagnostakis
-Domenico Accili
-Jing Luo
-Kalyani Raravikar
-Rob Knight
-Jonathan W Cunningham
-Chelsea Rutagengwa
-Lovedeep S Dhingra
-Jasmohan S Bajaj
-Robert M Cohen
-Mihaela Aslan
-Eduardo Chuquiure
-Alec Petersen
-Robert G Nelson
-Mark Rusznak
-Tannaz Moin
-Annaliese Widmer
-Nuzulul Kurniansyah
-Kavish R Patidar
-Christine P Petersen
-Alexander Cervone
-Shaun Wen Huey Lee
-Lawrence S Phillips
-Mandi Klamerus
-Arnaud D Kaze
-Robert R Henry
-Elisabetta Patorno
-Faiez Zannad
-Robert C Oh
-Ravi Choxi
-J Scott Daniels
-Rebekah J Walker
-Karin J Bosma
-Eduardo Chuquiure-Valenzuela
-Sameed Ahmed M Khatana
-Jose Walter Cabrera Honorio
-J Eng
-James J McGinty
-Iain Squire
-Steven Cogill
-Zachary J Kunicki
-Yilin Liang
-J Antonio Gutierrez
-Utibe R Essien
-Sophia L Campbell
-Julie M Paik
-John P Vu
-Edward J Boyko
-Joshua R Willard
-Edimar Bocchi
-T Alp Ikizler
-Ivy Samuels
-Yana Hrytsenko
-Karen L Furie
-David E Cummings
-Pandora L Wander
-Olivia M Hopton
-Eric Brown
-Elaine W Yu
-Jindrich Spinar
-George Bakris
-John M Stafford
-Akshay Desai
-Jennifer A Teske
-Breanne M Barrow
-Eleni Pilitsi
-Barry A Borlaug
-Kalpana Velmurugan
-Roberto Kalil
-Thomas Delate
-Kusum Kharbanda
-Dan Wang
-William A Bauman
-Mary Jane Nettles
-Zhi Zhao Liu
-Dawn Wolfgram
-Karen A Hicks
-Pardeep S Jhund
-Martina Brueckmann
-Joshua H Atkins
-Yaling Han
-Carlos G Grijalva
-Sridharan Raghavan
-Robert J Glynn
-Gustavo Campos
-Margo P Emont
-Marcela Brissova
-Barry Wall
-Erica M Garner
-McKenna Nevers
-Jagriti Upadhyay
-Iahn Cajigas
-Stephen D Zucker
-John Michael Gaziano
-Ion S Jovin
-Antonio Carolei
-Karla C Hurt
-Ramesh Bellamkonda
-Nicole V Deville
-Lisa Chastain
-Erin R Cohen
-Sahar Takkouche
-Victor C Shi
-Alexander C Fanaroff
-Helen Tesfaye
-Karuna Rasineni
-Bernard Zinman
-J V Pardo
-Cordula Zeller
-Javed Butler
-Jared D Slattery
-Xuan-Mai T Nguyen
-Patrick Schloemer
-Andrew J Morris
-Conner R Hill
-Daniel Cotton
-Inder Anand
-Joseph S Ross
-Nida Firdous
-Christopher deFilippi
-Afshin Salsali
-Marie-France Seronde
-Gary Meininger
-Ashraf S Gorgey
-Scott A Soleimanpour
-Jie Fan
-Alexander T Sandhu
-Alexandra Leto
-Y Akiba
-Josep Comin-Colet
-Anna Maria Langkilde
-Angeliki M Angelidi
-Alexander Chang
-Yichen E Fang
-Avnee J Kumar
-Manuel Blandino-Rosano
-Steven E Kahn
-Winnie Huang
-Ravinder K Gill
-Waddah A Alrefai
-Julia M Akeroyd
-Mathijs C Bunck
-Willy M Valencia
-Michael Steffes
-Atsukazu Kuwahara
-Joshua I Gold
-S Vincent Wu
-Idris Yakubu
-Elizabeth A Lawson
-Mario Cristancho
-Yasutada Akiba
-Leonard E Egede
-James R Goldenring
-Ayush Giri
-Heidi J Silver
-Gilles R Dagenais
-Brian R Charest
-Wayne Ho
-Dong-Ju Choi
-Zachary Ranta
-Robert L Seilheimer
-Xianyang Zhang
-Angeline Fry
-Sushama K Sreedhara
-Soumya Nagesh
-Gai-Linn K Besing
-David T Wood
-Andrew Buelt
-Sunder Raj D Mudaliar
-Toni R Winder
-Ony Araujo Galdino
-Connor C Pfister
-Lily G Bessette
-Sanjiv J Shah
-Stefan Blankenberg
-Kristen Wilhite
-Shoshana H Ballew
-Kueiyu Joshua Lin
-Adeera Levin
-Kathryn N Porter Starr
-Amanda Howard-Thompson
-Ramon C Sun
-P Roussos
-Lan Jiang
-Neil R Powe
-Anne R Meyer
-Donald E Cutlip
-Brian Ferolito
-Bethany A Carboneau
-Karen Armbrust
-Alex Wiezorek
-Alexander C Peterson
-Norman L Block
-Pankaj Arora
-Uttam Rao
-Stephen M Mongovin
-Arya Aminorroaya
-Linda Tran
-Sankar D Navaneethan
-Elham Mosleh
-Mitsuaki Sawano
-Benedikt A Aulinger
-James Sall
-Brian Fuehrlein
-Cynthia Delgado
-Young-Bum Kim
-Nathalie Esser
-Nancy J Shen
-John R Saltzman
-Ikuo Kato
-Elsa Diaz
-Scott Cohen
-Leon Luong
-Chelsi D Cassilly
-Varsha Singh
-Sarah E Davis
-Carolina M Pusec
-Ilya Golovaty
-Claudia S Tamayo-Torres
-Erik N Hansen
-Michael J Bartel
-Samuel Herberg
-João P Ferreira
-Anne M Lovejoy
-Alice Jackson
-Andrea Mari
-Hayden B Bosworth
-Daniel E Forman
-Shanthi Srinivasan
-Ann Marie Householder
-Douglas K Owens
-Mohammad Dar
-Brendan T Keenan
-Ray Stokes Peebles
-James M Isbell
-Sergio V Perrone
-Darian T Carroll
-Matthew F Yuyun
-Ionut Bebu
-June R Rambousek
-Tomoki Okuno
-Eric S Nylen
-Andreas Filippaios
-Brett A Kaufman
-Catherine M Viscoli
-D Melle-Milovanovic
-Manjula Kurella Tamura
-Jamal A Ibdah
-Sebastian Niezen
-Kieren J Mather
-Dmitry Kondrikov
-Linus T Tsai
-Carol Casey
-Michelle T Lee
-Tanya M Laidlaw
-Martha Kubik
-Junbo Ge
-Ruben Hernaez
-Franck Mauvais-Jarvis
-Rob Holleman
-Mitchell L Schubert
-Arthur Swislocki
-M Loviscach
-David J Ramsey
-S Mudaliar
-Richard L Printz
-Aristotle G Leonhard
-Jesse C Christensen
-Natalia Zaozerska
-Alese E Halvorson
-Milton Packer
-Helen Petrovitch
-Kenneth Cusi
-Aimilia-Eirini Papathanasiou
-Steven M Asch
-Varman T Samuel
-Akhil R Chakravartula
-Bridget DiPrisco
-William J Aronson
-Darae Ko
-Huijuan Dou
-Luis M Ruilope
-Jinlin He
-Robert L Raffai
-Amal Adra
-Jiande D Z Chen
-William E Snyder
-John R Petrie
-Eric Davidson
-Steven D Coon
-Danielle Bellavance
-Tom Elasy
-Katsiaryna Bykov
-Alvin C Powers
-David DeMets
-Rona Zhou
-Petra Popovics
-Noah S Philip
-Orly Vardeny
-Hermes Jose Florez
-Riley Weaver
-John B Buse
-Rebecca Irlmeier
-Konstantinos A A Douglas
-Robert J Myerburg
-Min Zhuo
-Laura C Feemster
-Melissa H Bloodworth
-Katherine N Gibson-Corley
-Qianni Hu
-Rui Chen
-Sunder Mudaliar
-Panupong Hansrivijit
-Elvis A Akwo
-Kenneth Quinto
-Natasha Dave
-Ethan Alt
-Leo F Buckley
-Paul L Hess
-Markus M Rinschen
-Atheendar S Venkataramani
-Peter Ringleb
-Bilgunay Ilkin Safa
-Stefano Del Prato
-Daniel Lindholm
-Raymond Q Migrino
-Konstantinos C Siontis
-Vlado Perkovic
-Stefan D Anker
-Vera Yakovchenko
-Fasiha Kanwal
-Michael W Holliday
-K Zhao
-Scott Rothenberger
-Lawrence Baruch
-Matthew W Haemmerle
-Jan Basile
-Eva Pozsgai
-James M Luther
-Kjersti Rich
-Kevin Redding
-William C Cushman
-Yiwen Yao
-Amy Claxton
-Mauricio G Cohen
-David A Morrow
-Rishi J Desai
-Zahir Kanjee
-Kevin J Sullivan
-Amy C Keller
-Payam Fathi
-Ahmed Chatila
-Gerald W Dryden
-Bradley R Newcomer
-Xiaoxi Yao
-Chern-En Chiang
-Jorge Plutzky
-Amy Lo
-Abdulla A Damluji
-Matthew R Hayes
-Mohamed Omer
-Gregory G Schwartz
-Elizabeth E Hanchrow
-Nwamaka D Eneanya
-Keith C Chan
-Ghazala O'Keefe
-Jiahua Li
-Stuti Dang
-Heming Wang
-Philip S Tsao
-Erik J Groessl
-Daniel J Gottlieb
-Shinji Toki
-Andrew O'Neil
-Serena C Houghton
-Anabel Lin
-Bria Sydner
-Sebhat Erqou
-Prabhleen Singh
-Gary A Ford
-Michael L Niehoff
-Jinsook Son
-Elsa S Strotmeyer
-William Duckworth
-Hansol Kang
-Daniel Sanford
-David Tanne
-Chunli Feng
-Frank A Anania
-Carlos Bernal-Mizrachi
-Karen M D'Souza
-Timothy R Morgan
-Rajesh Ramanathan
-Rudolf Lucas
-Melissa A Linden
-Emily M Overway
-Hyder Said
-Mixael Zirio Mustafa
-Howard M Julien
-Jaroslaw Drozdz
-Brendon Chung
-Ernesto Bernal-Mizrachi
-Kathryn M Hurren
-S Nissen
-Brandon Baer
-James Liu
-Yingying Sang
-Michael J Ryan
-Stephen J Nicholls
-Ian H de Boer
-Hong Zhang
-Martin Lefkowitz
-Roger D Reidelberger
-Max G Leung
-J David Spence
-Katherine R Simon
-Natalia-Maria Keklikoglou
-Maria P Kraemer
-Edouard L Fu
-Alexandra Scrymgeour
-Shari S Rogal
-S Gandy
-Yanping Li
-Amer Joseph
-Yuhan Lee
-Nikolaus Marx
-Tom A Elasy
-Luca Szalontay
-Jorge Antonio Gutierrez
-Christopher C Thompson
-Alexander R Chang
-Faraaz A Shah
-Mark W Parsons
-Seth Truran
-Subbiah Pugazhenthi
-Ahmed M Elmansi
-David J Papke
-Sasidhar Uppuganti
-Tina V Hartert
-Jacqueline M Ho
-G Gaich
-Abdo Asmar
-Barbara M Brooks-Worrell
-Daniel Anthony DiLeo
-Matthew D Spann
-P Mason McClatchey
-Eldrin F Lewis
-Roger Reidelberger
-Daniel R Katzenberger
-Terrence Michael A Litam
-Venu Menon
-Fei Dai
-Dae H Kim
-Seoyoung C Kim
-William D Hill
-Chyke A Doubeni
-Devin Abrahami
-Ileana L Piña
-Tom Greene
-Jeph Herrin
-Marisol A Ramirez
-Chunhua Dai
-Ravinder Singh
-Scott L Hummel
-Carol Pollock
-Cyrus Desouza
-Leonid V Zingman
-Josef Coresh
-K Wolski
-Yao Dai
-Alexis Rose
-Amit Goel
-John T Walker
-Vicente E Torres
-Juraj Koska
-Michael Fuchs
-Joshua Norris
-Helen A Goodluck
-Lesley A Inker
-James L Rudolph
-Carmela Socolovsky
-Sophia H Hox
-Jeffrey M Karp
-Victoria G Weis
-William O'Brien
-Brian Engelhardt
-Harold P Adams
-Steve V Edelman
-Samantha Gonski
-Heather Patton
-Jian Zhang
-David Wang
-Thomas Severin
-Jorge Thierer
-Nihar R Desai
-Darshan Khangura
-Karly Kroeten
-Kelli L Boyd
-Ted Robert Grabarczyk
-Scott C Thomson
-Michael R Jaff
-Ajar Kochar
-Dawn Kleindorfer
-Raj K Goyal
-Haider J Warraich
-Caroline M Apovian
-Kelson Zawack
-Christos Mantzoros
-Konstantinos Stavropoulos
-David A D'Alessio
-Lorraine B Ware
-Arijeet K Gattu
-Peter Carson
-Panai Song
-Kyle Riedmann
-Andrew Brown
-Brent Freeman
-Zsolt Bagi
-A Burke Gurney
-Michael P Girouard
-Kyra A Shelton
-Gregory G Ginsberg
-Lauren A Eberly
-Jennifer S Schwartz
-Anders Grubb
-M Sue Kirkman
-Elena C Vasti
-Cherylyn Beckey
-Michael C Wang
-Hiddo J L Heerspink
-Lei Zhao
-Carolyn S P Lam
-Jerry P Palmer
-John R Teerlink
-Joshua A Boyce
-Julie A Lynch
-Yukiomi Nakade
-Phyo T Htoo
-Liang Chen
-Catherine Vu
-Jimena Tatiana Hathaway
-Daniela Sierra-Hernandez
-Lars H Lund
-Suzanna W Shieh
-Scott DuVall
-Lei Yan
-C Robb Flynn
-Sara Sterling
-Bruce M Psaty
-David B Mount
-Vijay Chopra
-Laura Valenzuela-Vallejo
-Lovedeep Singh Dhingra
-Marvin Ryou
-Biykem Bozkurt
-Eunyoung Choi
-Tatyana Shamliyan
-Charu Gandotra
-Elysa M Wolf
-Jeffrey William
-George Hripcsak
-Adam P Bress
-Christian M Warren
-Anthony R Angueira
-Judith G Regensteiner
-Perica Davitkov
-Stephen Burgess
-Koji Maruta
-Donald D Anthony
-Mikhail N Kosiborod
-Yshai Yavin
-Jennifer C Dunn
-Haiqing Li
-Hiroyuki Tsutsui
-Kasia Goleniewska
-Stephen J Pandol
-Shira Yun
-Anna Korpak
-Mayur B Patel
-William G Bain
-Paul G Thomes
-Ryan Bremseth-Vining
-John J V McMurray
-Seng Chan You
-Steven Edelman
-David J Leehey
-Eugene Braunwald
-Béla Merkely
-Peter Johann Raubenheimer
-Raymond C Pasek
-Nadim Mahmud
-William J O'Brien
-Hanna M Ollila
-Madan Kumar Arumugam
-Anna J Son
-Matthew Spann
-Vivian P Douglas
-George L Bakris
-Marguerite Daus
-Niharika Katkam
-Megan M Cook
-Yoshio N Hall
-Olivia Papacostea
-Michael Matheny
-Stephen P Fortmann
-Edwina Choung
-Satish K Singh
-Dinah Foer
-Andrew I Sullivan
-Lawrence P Reagan
-Patrizia M Germano
-Fatima Cody Stanford
-Yuk-Lam Ho
-Christie M Ballantyne
-James E Blevins
-Srinivasan Beddhu
-Vaishali Patel
-Traci M Bartz
-Stephen S Rich
-Lawrence M Brass
-Binu V John
-Alfred L Fisher
-Yunshan Liu
-Michael G Shlipak
-Wei Sha
-Gretchen Swabe
-Michelle B Bales
-Eric Nolen-Doerr
-Thomas A Bayer
-Maja Cikes
-Sandhya S Thomas
-Marc P Bonaca
-Nancee V Waterbury
-Mohammad Shadab Siddiqui
-Christopher M Ryan
-Sifang Kathy Zhao
-Michael W Steffes
-Christopher M Kramer
-Ishak A Mansi
-Susanna C Larsson
-William A Banks
-Michele Senni
-Jin J Zhou
-James E Tcheng
-Alexandre C Pereira
-David J Schmit
-Robin A Hurley
-Nadejda Bozadjieva-Kramer
-Catherine G Derington
-Mohamad Mokadem
-Luigi Gnudi
-Edward Villa
-Ileana Pina
-Raj Shah
-Michael Doumas
-Jieyan Wang
-Susan Phillips
-Amir Zarrinpar
-Emilio D Poggio
-Angela Linderholm
-Benjamin D Greenberg
-Rebecca L Hull
-Weisong Zhou
-Bindiya Thakkar
-Elena Barengolts
-Brian L Claggett
-Kenneth Rosenfield
-Harlan M Krumholz
-Souvik Sen
-Jai Moo Shin
-M Kamran
-Hua-Chang Chen
-Christos S Mantzoros
-David W Oslin
-Kerri L Cavanaugh
-Seth J Baum
-Tamar Sofer
-Roger Rodby
-Mark Wilson
-Taufiq Salahuddin
-Michael F LaFountaine
-Adel Rizkala
-Dan-Vinh Nguyen
-Debra Saliba
-Julio A Chirinos
-Chandrashekar Bohra
-Adam Whaley-Connell
-Samuel T Kuna
-Susan Redline
-Douglas P Kiel
-Jose Francisco Kerr Saraiva
-Joseph Blankush
-Christopher Jacobs
-Alip Borthakur
-Amir Qaseem
-Kyong-Mi Chang
-Yuehua Li
-Matthew D Howe
-Michael Shawn McFarland
-Subodh Verma
-Daniel A Franco
-Peter W Groeneveld
-Valentina Guatibonza-García
-Brianna Shinn
-Liron S McCauley
-Sankar Navaneethan
-Dhiren Patel
-Roger Ho
-Dick de Zeeuw
-Aurelio Galli
-R Stokes Peebles
-Meg J Jardine
-Christina Nowack
-Jason A Egge
-Scott D Solomon
-Eric N Brown
-Benjamin Viernes
-Blair J Ellis
-Jonathan Zhang
-M Shawn McFarland
-Bing Lu
-Hui Nian
-Melinda Amornyard
-Peter Kolkhof
-Michelle A Erickson
-Stephen W Waldo
-Ellis R Levin
-Anne N Thorndike
-Thomas Eschenhagen
-Stéphanie B Mayer
-Christopher M O'Connor
-Wilfredo López-Ojeda
-W Bryan Wilent
-Ana M Palacio
-Amy B Karger
-Dolores M Cortez
-Renzhi Cai
-Friederike Cuello
-Cyrus V Desouza
-Julia Browne
-Nadia Giannetti
-Yiling Fu
-R Scott Rector
-Vincent Wu
-Derek D Mafong
-Michael A Tsoukas
-Phillip B Hylemon
-Gabor Halmos
-Linda Fried
-John P Thyfault
-Dennis Jensen
-Garima Arora
-Dawn C Schwenke
-Julie A Bastarache
-Laura Mauri
-Patrick B Ryan
-Nicholas Kenyon
-Srinath Adusumalli
-Sanjay Kaul
-Marc A Pfeffer
-Teguru Tembo
-Deborah J Wexler
-I Kaji
-Timo Rieg
-David Sim
-David R Sinacore
-Octavia Pickett-Blakeley
-Inuk Zandvakili
-Waheed Jamal
-Phyllis Thangaraj
-Katherine M Wang
-Takara L Stanley
-David M Charytan
-Janani Rangaswami
-H M James Hung
-Anton E Ludvik
-Pichamol Jirapinyo
-Nathaniel Hart
-Ricardo Mella
-Tadarro L Richardson
-Carol Simons
-Peter W F Wilson
-Adam Tremblay
-Salim S Virani
-Rishi K Wadhera
-Adam J Obley
-Sheldon E Litwin
-Spencer R Andrei
-Akhil Pampana
-Volker Vallon
-Naveed Sattar
-Alex J Chang
-Sabina Casula
-Matthew Lane
-Minjin Lee
-Digna R Velez Edwards
-Jingmao Li
-Ramsey Cheung
-Cody Rutledge
-Cassianne Robinson-Cohen
-Mauro Moscucci
-Vikrant G Deshmukh
-João Sérgio Neves
-Mallory L Accursi
-Marc Froissart
-Alexis Flowers
-Alvin Haver
-Jefferson L Triozzi
-Julio E Ayala
-Angela Enriquez
-Mahboob Rahman
-Jose R Gonzalez Juanatey
-Mary T Thanh Hai
-James Januzzi
-Marissa W Dunham
-Edison Tsui
-Clair Blacketer
-K C Lloyd
-Jennifer A Jende
-Kristin M Bullock
-Barbara Gulanski
-Sumon Roy
-Michael E Matheny
-Stavros Drakos
-Steven V Edelman
-Ryan P Ceddia
-Theodoros Stylianides
-Filipe A Moura
-Susan Crowley
-Ricardo Correa-Rotter
-Muthiah Vaduganathan
-C Jan Willem Borleffs
-Willy Marcos Valencia
-Thao D V Le
-Ajay Sood
-Medha Munshi
-Pavlina Chrysafi
-Annika Hebbe
-Robert Edwards
-Guadalupe Garcia-Tsao
-Yuntian Liu
-Victor Shi
-Brian W Spitzer
-Young Chul Kim
-Valerie L Arends
-Gerasimos Filippatos
-W A Banks
-Karen Atkinson
-Munhyung Bae
-Tengjiao Cui
-Suwan Oh
-Dave L Dixon
-Jordana B Cohen
-Alena Shostak
-D L Bhatt
-Marijana Vujkovic
-Nicholas L Smith
-Matina Kouvari
-Akira Onishi
-Mark Gorman
-Brendan M Everett
-Billy Dunn
-Maria Crespo-Masip
-Amy R Schwartz
-Ashley Y Wu
-Sara J Couture
-Waleed Al Habeeb
-Yangshuo Hu
-Kristen M Kulasa
-Howard Dittrich
-Juan Esteban Gomez-Mesa
-Ankeet S Bhatt
-Chrysoula Boutari
-Heidi Silver
-Kasia J Lipska
-Lin Yang
-M Doumas
-Ali Rizvi
-Angelica J Motta
-Gregory T Cross
-Karen Kimura
-Sara C Markley Webster
-Alan S Go
-Yumei Cao
-Sarah Pemberton
-Gerjan Navis
-Thomas A Wadden
-Kamal Henderson
-R H Erickson
-Preethi Veeragandham
-Manfredi Rizzo
-Ajaykumar Rao
-Kelly C Allison
-Jane E B Reusch
-C Michael Gibson
-Lauren A Beste
-Lisa Bastarache
-Neil Phillips
-L Parker Gregg
-Eileen O'Meara
-Brendy S Fountaine
-Martin Buysschaert
-Jared W Magnani
-Erasmus Bachus
-Maritza J Romero
-Kristine D Gu
-Hilary E Wilson-Pérez
-Stavros G Drakos
-Risa B Burns
-Ana I Maldonado
-Kaitlyn G Nwaba
-Kristy Ou
-Lawrence H Young
-Maria Yannakoulia
-Craig J McClain
-Arantxa Ramirez-Cisneros
-Dong D Wang
-Matthew R Allen
-Piotr Ponikowski
-Hans-Peter Brunner-La Rocca
-Amber E Johnson
-Layla A Abushamat
-Kim Hansen
-Kevin P Kennedy
-Adrian F Hernandez
-Heidi Krause-Steinrauf
-Olivia M Farr
-S Zola-Morgan
-Vincent Lo Re
-Mitchell A Psotka
-Valerie F Ricciardi
-Amber J Hackstadt
-Angeliki Katsarou
-Amy C Engevik
-Silvio E Inzucchi
-Pradeep K Dudeja
-John R O'Leary
-Stefan Janssens
-Izumi Kaji
-Christopher P Cannon
-Stuart J Pocock
-Andrew Yuhas
-Steven E Nissen
-Michael Zile
-Jeremy Pettus
-Joseph Spengler
-Clifford Qualls
-Yasushi Sakata
-Katherine N Cahill
-Mei-Chiung Shih
-Irene E Schauer
-Christa Curtis
-Dan Dobreanu
-Oltjon Albajrami
-Violet S Lagari
-Jennifer R Kramer
-V Joshi
-Huang-Ge Zhang
-Dengming Lai
-Payal Kohli
-Chungsoo Kim
-Sergio Perrone
-Gabriella A Tagliapietra
-Anna Goebel
-Aline F Pedroso
-Elizabeth A Cook
-Barry M Brenner
-Wayne Clark
-Amanda B Watters
-A Michael Lincoff
-Zhihong Yu
-Carol A Casey
-Dhiren K Patel
-Jacob A Doll
-Ryan D Sheldon
-Henry B Burch
-Sean P Collins
-Ayse Aytaman
-Dae-Joong Kang
-Luis Tulloch-Palomino
-Katherine Callaway Kim
-Bruce Coull
-Khalidur Rahman
-Michael C Petriello
-Scott Bull
-Govinda J Weerakkody
-Ritikaa Khanna
-Margaret Tiktin
-Mary Korytkowski
-Violet Lagari
-Timothy Billiar
-R Harsha Rao
-Kent Heberer
-Alanna Chamberlain
-Isabel A Hujoel
-Magnus O Wijkman
-Miklos Jaszberenyi
-Daniella Marchetti
-Kendrick Murphy
-Casey H Halpern
-Iyas Daghlas
-Margaret F Prescott
-John M Lachin
-Magdolna Kovacs
-Kevin D Niswender
-Gabriella Maze
-Mary E Larkin
-Jun Nagai
-Jeremy B Sussman
-Liming Qiu
-Torsten P Vahl
-Masahiro Murakami
-Marco Antonio Alcocer-Gamba
-Claudio Gimpelewicz
-Yang Ou
-Emmanuel Rapp
-Rajiv Agarwal
-Marta Zarandi
-Mona Mashayekhi
-Taylor Sprague
-Matthew J Belanger
-Basma Fattaleh
-Ran Tao
-Octavia Pickett-Blakely
-Jesse C Seegmiller
-Angela Haczku
-Andrew D Dodson
-Hermes J Florez
-Susan A Farr
-Joshua P Thaler
-Diana Barb
-Karen Jerome-Zapadka
-Rodger A Liddle
-Henry R Kranzler
-Elias J Dayoub
-Natia Peradze
-Aoun Laurence
-Curtis S Harrod
-Elizabeth Colombo
-Deborah Wexler
-Arielle Gabalski
-Alice Babin
-Shruti M Gandhi
-Vivian Cristofaro
-David R Gagnon
-Jason A Dominitz
-Natalia Lopez
-Greg Poffenberger
-Kelly Cho
-Rosette J Chakkalakal
-Luke E Zabotka
-Nisha Bansal
-Naji Younes
-Cyrus DeSouza
-Frank W Booth
-Nana Pogosova
-Michael Böhm
-Benedikt Schrage
-Fatima Rodriguez
-Scott M Damrauer
-Alfred K Cheung
-Antea DeMarsilis
-Walter C Willett
-William Parsons
-Scott Culver Thomson
-Wenke Hwang
-Matthew J Crowley
-J M Meyer
-Robert Feldman
-Laura A Petersen
-Paul M Palevsky
-Sarah D Berry
-Andrew Chang
-Sadhana Kanoo
-Pei-Ling Chu
-William A Pace
-Linda F Fried
-Shuai Yuan
-Natalie Koury Wissman
-Sarjukumar Panchal
-Michael F La Fountaine
-Michael V Boland
-Ying Q Chen
-Matthew A Cantrell
-Michelle Sands
-Nicholas Wettersten
-Neal L Weintraub
-Camelia Burciu
-Seema Saksena
-Robin Conwit
-P Michael Ho
-Hanifah Davis
-V Haroutunian
-Sakeneh Zraika
-Magnus Petersson
-Michael Throolin
-Cameron Martino
-Neda Rasouli
-Lok Hin Lee
-Sean J Iwamoto
-Matthew J Potthoff
-Hylton V Joffe
-Karine Suissa
-Valeria Gutierrez de Piñeres
-Yuji Oe
-Ryan Marks
-Wen-Chih Wu
-Janice Raabe
-Katherine W Scangos
-Joseph F Rizzo
-Camila B Schmidt
-Cameron Schlegel
-Shannon E Townsend
-Jonathan D Brown
-Hiroshi Mashimo
-Nathan D Putz
-Lewis J Frey
-Tina E French
-Christina Magnussen
-Evan D Rosen
-Felipe Martinez
-Luca F Valle
-Jieyun Yin
-Petr Jansky
-Claudio Perez-Leighton
-Wajd Alkabbani
-Brian C Lund
-Rohan Khera
-Ryan D Morrison
-Jeffry S Nyman
-George Capuano
-Otis D Wilson
-Chintan V Dave
-M A Gama-Sosa
-Sungho Bea
-Arpi H Roach
-Scott L DuVall
-Gitanjali Srivastava
-Qiang Shu
-Namrita Trivedi
-Shubha Priyamvada
-Yanmei Guo
-Alessandro Doria
-Hocine Tighiouart
-Disha Joshi
-Laure Sayyed Kassem
-Istvan Czikora
-Wonkyung Choi
-Charles S Dela Cruz
-Kate Lillegard
-Carolyn Su Ping Lam
-Ronald L Prigeon
-Mackenzie K Honeycutt
-Kristina M Utzschneider
-Dustin E Bosch
-Connie M Rhee
-Michelle M Estrella
-Elliott Lowy
-Ashok Balasubramanyam
-Bernard R Chaitman
-Shriram Nallamshetty
-Deidra C Crews
-Marc A Suchard
-Fahim Abbasi
-Sina A Gharib
-Anastassia Amaro
-Norman L Stockbridge
-Ashley A Smith
-Erin E Thompson
-Kenneth W Mahaffey
-Avik Ray
-Jack A Allan
-Thomas H Leung
-George N Ioannou
-Therese S Salameh
-Huiping Zhou
-Katherine N Bachmann
-Ashwin S Nathan
-Wei Yang
-D Jagasia
-Peter Reaven
-Justin L Grobe
-H M Said
-Floyd W Burke
-Martin P Lefkowitz
-Anna Ostropolets
-Rita Bottino
-Melanie Scott
-Khadijah Breathett
-Michael Bergman
-Jeffrey S Gonzalez
-Corinna Koebnick
-Guo Wei
-Ph Gabriel Steg
-Joseph J Castillo
-Kyung Min Lee
-Adriana M Hung
-J R Goldenring
-Susan L Furth
-Shari L Targum
-Patrick Spoutz
-Brian T Layden
-Guoqiang Gu
-Benjamin F Voight
-Jamie Calma
-Muhammad Nauman Jhandier
-Sula Mazimba
-Kevin G Lynch
-Moshe Levi
-Pradeep Mutalik
-Pierre Asselin
-Quanhu Sheng
-Ali Tavakkoli
-Yuan Lu
-Rudolf A de Boer
-L Romayne Kurukulasuriya
-J R Strawn
-Meera Harhay
-Peter Thomas
-Elizabeth M Rhea
-Akshay S Desai
-Suzanne Oparil
-Eric A Schwartz
-Marie Kerr
-Tao Liu
-Peter D Reaven
-Dawn Scott
-Kirtipal Bhatia
-Steven K Grinspoon
-Matthew T Stier
-Joshua A Beckman
-Yejee Lim
-Shahnaz Sultan
-Roxanne Desiderio
-Mauro Gori
-Jennifer Huffman
-Salvatore Crisafulli
-Phyllis Thangraraj
-Kamal Rahmouni
-Kai Zhang
-Luis F Lara
-Aline Pedroso Camargos
-Kellen Cristina da Cruz Rodrigues
-Rebecca L Hull-Meichle
-Anna Gavrieli
-Dina H Griauzde
-Sandra Alvarez Calvillo
-Kusum K Kharbanda
-Gregory M Cole
-Walter N Kernan
-Huiyong Yin
-Jennifer Meyer Reid
-Sathish Kumar Perumal
-Jessica K Devin
-Peng Li
-Janinne Ortega-Montiel
-Cyrus R Mehta
-Ann M Spungen
-Suleiman Al Ashi
-Angela Zielinski
-Shuruq A Atway
-Sharon A Macwan
-Sabyasachi Sen
-Glenn N Levine
-Doris A Stoffers
-Yangyiran Xie
-Guang-Yu Yang
-Elizabeth M Vaughan
-Gerald J Taborsky
-Jennifer B Green
-Robert Greevy
-Louise Mawn
-William F Parsons
-Michael R Zile
-Jose F Figueroa
-Andrew Farb
-Konstantinos Stefanakis
-Kevin I Duan
-Amara Sarwal
-Joao Pedro Werneck-De-Castro
-James D Chappell
-Poorvika Babu
-Konstantinos Imprialos
-Donald R Miller
-Rafael Diaz
-Haibo Wang
-David J Maron
-Christianne L Roumie
-Lois A Katz
-Irving Vidaurre
-Rodica Pop-Busui
 Simon A Mallal
-Tekla Smith
-Vasco Pontinha
-Jenna Klimovich
+Elliot Sternthal
+Benjamin D Greenberg
+Christine P Petersen
+Jieyun Yin
+Jiande D Z Chen
+Hans-Peter Brunner-La Rocca
+Sara C Markley Webster
+Curtis S Harrod
+Angeliki M Angelidi
+Eileen O'Meara
+David R Gagnon
+Tomasz Jurga
+Elizabeth Colombo
+Joseph V Bonventre
+Julio E Ayala
+Lewis J Frey
+Stephen D Zucker
+K Wolski
+Huijuan Dou
+Alexandra Leto
+Wei Yang
+Benjamin F Voight
+Ernesto Bernal-Mizrachi
+Shuai Yuan
+Shuruq A Atway
+Melissa A Simon
+Robert J Myerburg
+Dhiren K Patel
+Panai Song
+Julie A Bastarache
 McKenna R Nevers
-Bem Agegnehu
-Joseph M Elsakr
-Naman S Shetty
-Ravneet Sandhu
-Marianthi Kavelidou
-Sven Schnaidt
-N Zeng
-Ron L Prigeon
-Samuel Grossman
-Bertram Pitt
-Yu Wang
-Ronald Samuel
-Lina Aguirre
-Abhay K Varma
-Georgia Anastasiou
-Jessica Yoon
-Raymond Thai
-Prasanth K Chelikani
-Marc Suchard
-Florian Boenner
-Eby M Mosieri
-Vinh Nguyen Pham
-Andrew D Wiese
-Basma N Fattaleh
-Anastasia-Stefania Alexopoulos
-Joseph R Pisegna
-Neha Bapatla
-Matthew Calumpit
-David R Saxon
-LiMei Qin
-Nehal Vekariya
-Jerome I Rotter
-Stefan P Janssens
+Brian W Spitzer
+Vikrant G Deshmukh
+Adam J Obley
+Amy R Schwartz
+Amy C Keller
 Inês Mariana Lourenço
-Catherine Dupuy
-David C Wheeler
-James R Sowers
+Doris A Stoffers
+Debra L Waters
+William O'Brien
+Jin J Zhou
+Jennifer S Lee
+Andrew D Wiese
+Jonathan W Cunningham
+Stephen J Pandol
+Hocine Tighiouart
+Emmanuel Rapp
+Juraj Koska
+Samuel Grossman
+Stavroula A Paschou
+Leo Berger
+Shannon E Townsend
+Pankaj Arora
+William J Aronson
+R Scott Rector
 Tanja Zeller
+Mohammad Dar
+Bruce Neal
+Luca F Valle
+Jesse M Cedarbaum
+Ariel Freedman
+Jesse C Seegmiller
+Sanket S Dhruva
+Angela Y Tong
 Andrew D Rule
-Persio David Lopez
-Michail Kokkorakis
-Geetu Raheja
-Xian Yu
-Carl J Lavie
-Janet Schnee
-Jennifer M Primack
-Janet M Schnee
-Andrew S Levey
-Mina P Ghatas
-David H Au
-Julianna Mastrorilli
-David Fulton
+David T Wood
+Stuti Dang
+Jessica Yoon
+Korri S Hershenhouse
+Rudolf A de Boer
+Steven Edelman
+Pierre Asselin
+Kellen Cristina da Cruz Rodrigues
+Ali Tavakkoli
+Nadejda Bozadjieva-Kramer
+Fasiha Kanwal
+Brian E Cade
+Yuan Lu
+Brit Mollenhauer
+Kyung Min Lee
+Eduardo Chuquiure-Valenzuela
+Melissa A Linden
+Eric S Nylen
+Sachin P Yende
+David A Morrow
+Govinda J Weerakkody
+Digavalli V Sivarao
+Brendon Chung
+Rishi J Desai
+Xiaodong Zhu
+Ion S Jovin
+Ravinder K Gill
+Matthew D Spann
+Torsten P Vahl
+Aoun Laurence
+Tomoki Okuno
+Robin A Hurley
+Benedikt A Aulinger
+Claire J Hoogendoorn
 Peter Rossing
-Sushama Kattinakere Sreedhara
-Michael LaPorte
-Hannah Mathew
-Hashem B El-Serag
-Richard M Breyer
+Neil Phillips
+Afshin Salsali
+Breanne M Barrow
+V Haroutunian
+Tae Kon Kim
+Marissa W Dunham
+Payal Kohli
+Alec Petersen
+Waheed Jamal
+Jeffrey William
+Jeremy B Sussman
+Paul M Palevsky
+Karen L Furie
+Karen Atkinson
+Ankeet S Bhatt
+Alexis Flowers
+Subbiah Pugazhenthi
+Nikolaus Marx
+Norman L Block
+Peter Ringleb
+Naji Younes
+Srinivasan Beddhu
+Disha Joshi
+Devin Abrahami
+Chyke A Doubeni
+Shiying Li
+Konstantinos Stefanakis
+Joseph F Rizzo
+S Mudaliar
+Natia Peradze
+Danielle Bellavance
+Michael E Matheny
+Walter C Willett
+Ayse Aytaman
+Javier A Valle
+Ileana L Piña
+Alexandre C Pereira
+Olivia Papacostea
+Carolyn Su Ping Lam
+William G Bain
+Filippos Anagnostakis
+Peter Noseworthy
+Yangshuo Hu
+Yiling Fu
+Mark Gorman
+Serena C Houghton
+Matthew D Howe
+Matvey Goldberg
+Karen Armbrust
+Niharika Katkam
+Laure Sayyed Kassem
+L Romayne Kurukulasuriya
+Sarah D Berry
+Seoyoung C Kim
+Olivia M Farr
+Joseph M Zmuda
+Taneem Amin
+Deepak L Bhatt
+Charles S Dela Cruz
+Michael C Petriello
+Brian R Charest
+Brian Fuehrlein
+Cyrus DeSouza
+Jennifer S Schwartz
+Sven Schnaidt
+V Joshi
+Brendy S Fountaine
+Sankar D Navaneethan
+Phyllis Thangraraj
+Brian C Lund
+Lawrence H Young
+Patrick Spoutz
+Mallory L Accursi
+Akira Onishi
+Michael Bergman
+Howard M Julien
+Drew A Rideout
+David A D'Alessio
+Bernard Zinman
+Kaitlyn G Nwaba
+Kathryn N Porter Starr
+Kevin Niswender
+Alanna Chamberlain
+Bria Sydner
+Elizabeth Selvin
+Stephen D Wiviott
+Kristen Wilhite
+Richard M O'Brien
+Andrew I Sullivan
+Sahar Takkouche
+Andrew R Zullo
+Diane Rybacki
+Yangyiran Xie
+Ileana Pina
+Salvatore Crisafulli
+Robert Feldman
+Tami Wolden-Hanson
+Yao Dai
+Robert Henry
+S Zola-Morgan
+John R O'Leary
+Marie-France Seronde
+Michael R Zile
+Stephen J Freedland
+Joseph M Elsakr
+Susanna C Larsson
+Lan Jiang
+Ponni Perumalswami
+Lovedeep Singh Dhingra
+Ruben Hernaez
+James M Luther
+Lawrence M Brass
+Liron S McCauley
+Richard L Printz
+Konstantinos C Siontis
+Katherine N Gibson-Corley
+Tom A Elasy
+Rudolf Lucas
+Anna Maria Langkilde
+John B Buse
+Todd W Rice
+Lawrence P Reagan
+Istvan Czikora
+Rebecca Irlmeier
+Justin L Grobe
+Sundararajan Mahalingam
+June R Rambousek
+Brandon Baer
+Tadarro L Richardson
+Anne M Lovejoy
+Scott DuVall
+Brian Claggett
+Michelle B Bales
+Alexander C Fanaroff
+Renzhi Cai
+Ravinder Singh
+Pei-Ling Chu
+Matthew A Cantrell
+Camila B Schmidt
+Anna Ostropolets
+Therese S Salameh
+Steven E Kahn
+Gustavo Campos
+Angela Linderholm
+Ali Rizvi
+Michael Doumas
+Rui Chen
+Christie M Ballantyne
+Katherine M Wang
+Xian Yu
+Amir Zarrinpar
+Elizabeth E Hanchrow
+Stavros G Drakos
+Nicole M Butera
+Ronald Samuel
+William D Hill
+Tom Elasy
+Victor Shi
+R H Erickson
+Carlos G Grijalva
+Matthew J Potthoff
+Leonard E Egede
+Michael W Steffes
+John M Lachin
+David J Leehey
+Peng Li
+Frank A Anania
+Eric N Brown
+Neal L Weintraub
+Cassianne Robinson-Cohen
+Charlene Compher
+Joshua A Beckman
+Steven D Coon
+Phyllis Thangaraj
+Kasia Goleniewska
+Amara Sarwal
+Preethi Veeragandham
+Ahmed Chatila
+Stefano Taddei
+Faramarz Ismail-Beigi
+Georgia Anastasiou
+Themistocles L Assimes
+M Sue Kirkman
+Robert Plumley
+Sara J Cromer
+Robert M Cohen
+Pavlina Chrysafi
+Manjula Kurella Tamura
+Dong-Ju Choi
+Max G Leung
+Lauren A Eberly
+Katsiaryna Bykov
+Jiemin Liu
+Aimilia-Eirini Papathanasiou
+Subhash C Pandey
+Maria P Kraemer
+Adam Tremblay
+Ravneet Sandhu
+Jose Francisco Kerr Saraiva
+Andrew Farb
+Steven Cogill
+Hyder Said
+Eduardo Chuquiure
+Chung-Yi Tseng
+Nicholas L Smith
+Chrysoula Boutari
+Sarah E Davis
+Sumon Roy
+Derek D Mafong
+Linda Fried
+Adam Whaley-Connell
+Jerry P Palmer
+Sula Mazimba
+Dave L Dixon
+Sebhat Erqou
+Scott Culver Thomson
+Jing Wu
+Subodh Verma
+Raymond Thai
+Hilary E Wilson-Pérez
+Ricardo Mella
+James Liu
+Michael V Boland
+Marvin Ryou
+Amy B Karger
+Karin J Bosma
+Michael P Girouard
+Satish K Singh
+Robert Edwards
+Luis M Ruilope
+L Parker Gregg
+Spencer R Andrei
+Patrick B Ryan
 Karsten Duncan
-Young-Hoon Nho
+Kelson Zawack
+Angela Haczku
+Sara Reiss
+Calvin Eng
+Akhil R Chakravartula
+Vicente E Torres
+Laura C Feemster
+Kevin J Sullivan
+Venu Menon
+Lauren A Beste
+Tannaz Moin
+Sabina Casula
+Carmela Socolovsky
+Tina E French
+Vaishali Patel
+Natalia-Maria Keklikoglou
+Bernard R Chaitman
+Ishak A Mansi
+Michelle Sands
+Sifang Kathy Zhao
+Hansol Kang
+Heather Patton
+Dawn Wolfgram
+Taufiq Salahuddin
+Pradeep K Dudeja
+Bryan J McVerry
+Roger Reidelberger
+Luke E Zabotka
+Ayush Giri
+Pichamol Jirapinyo
+Alexander Cervone
+Laura Valenzuela-Vallejo
+Grace M Meers
+Hallie C Prescott
+Emily E Cole
+Timothy Billiar
+Janice Raabe
+Peter Thomas
+Nadim Mahmud
+Werner Poewe
+William F Parsons
+Eva Pozsgai
+Anoop Kumar
+Varun Sundaram
+Daniella Marchetti
+Eby M Mosieri
+Irfan Helmy
 Michael J Fowler
-Paulus Kirchhof
+Lesley A Inker
+S Gandy
+Daniel J Gottlieb
+Angeliki Katsarou
+Nathaniel Hart
+Yaling Han
+Nehal Vekariya
+Toni R Winder
+Andreas Filippaios
+Luis F Lara
+Steven V Edelman
+Bem Agegnehu
+John P Vu
+Mitsuaki Sawano
+Rob Holleman
+Janet M Schnee
+Akshay Desai
+Otis D Wilson
+Izumi Kaji
+Jonathan Zhang
+Kevin G Lynch
+Mandi Klamerus
+Chern-En Chiang
+Xiaoxi Yao
+Yana Hrytsenko
+Benedikt Schrage
+Kristin M Bullock
+Yusef Babar Saeed
+Jamal A Ibdah
+Eugene Braunwald
+Kenneth Quinto
+Joseph S Ross
+George L Bakris
+David J Ramsey
+Katherine W Scangos
+Samantha Gonski
+Quanhu Sheng
+Jessica K Devin
+Yasutada Akiba
+Lily G Bessette
+Roger Rodby
+Andrew O'Neil
+Angelica J Motta
+Peter W Groeneveld
+Michael F La Fountaine
+I Kaji
+S Vincent Wu
+Deborah Wexler
+Avnee J Kumar
+Robert R Henry
+Joseph J Castillo
+David Fulton
+Alexandra Scrymgeour
+Rajiv Agarwal
+Paul L Hess
+Elena C Vasti
+Julio Lopez
+Akhil Pampana
+Linda F Fried
+Lee M Kaplan
+Jorge Plutzky
+Maja Cikes
+Heidi Silver
+Sunil Verma
+Mayur B Patel
+Lina Aguirre
+Lin Yang
+Yan Tan
+Dinah Foer
+R Matthew Hutchison
+Sheldon E Litwin
+Emilio D Poggio
+Christopher deFilippi
+Dae H Kim
+Gretchen Swabe
+Jennifer Huffman
+Carlos Bernal-Mizrachi
+Jose F Figueroa
+Michael Matheny
+Wilfredo López-Ojeda
+Susan A Farr
+Kenneth Rosenfield
+Sarjukumar Panchal
+David R Sinacore
+Heather M Gilmartin
+James L Januzzi
+Young-Bum Kim
+Uttam Rao
+Christina Nowack
+Riley Weaver
+Dustin E Bosch
+Minhua Yang
+J R Strawn
+Wayne Ho
+Sarah Pemberton
+Rob Knight
+Chungsoo Kim
+Domenico Accili
+A Michael Lincoff
+Emily M Overway
+C Jan Willem Borleffs
+Frank W Booth
+Katherine Callaway Kim
+Jiahua Li
+Lisa Bastarache
+Susan Wolver
+Glenn N Levine
+Timothy R Morgan
+Heidi Krause-Steinrauf
+Margo P Emont
+Robin Conwit
+Paul Burton
+Daniel E Forman
+Anna J Son
+Maria Yannakoulia
+Jill P Crandall
+Charu Gandotra
+Cordula Zeller
+Timothy E Reddy
+Michelle A Erickson
+Khadijah Breathett
+Ted Robert Grabarczyk
+Jason Lin
+Joseph Blankush
+Andrew P Ambrosy
+Ryan D Sheldon
+Ran Tao
+Denis G Baskin
+Yichen E Fang
+Allan I Pack
+Yu Wang
+Christos Mantzoros
+M Kamran
+Persio David Lopez
+Spencer C Harris
+Josep Comin-Colet
+Ramon C Sun
+Cyrus Desouza
+Basma Fattaleh
+Paola Portillo-Sanchez
+John P Thyfault
+Roxanne Desiderio
+Kevin P Kennedy
+Jorge L Gamboa
+Mary E Larkin
+Tzvetana Katova
+Eric Nolen-Doerr
+Debra Saliba
+Catherine G Derington
+Risa B Burns
+Carol Casey
+Ionut Bebu
+Michael LaPorte
+Arivarasu N Anbazhagan
+Joshua I Gold
+Alex Wiezorek
+Diana Barb
+Christianne L Roumie
+Rama D Gangula
+Elaine W Yu
+John M Canty
+Scott Thomson
+Mary T Thanh Hai
+Zhihong Yu
+Donald E Cutlip
+Alexis Rose
+Mona Mashayekhi
+Cyrus V Desouza
+Franck Mauvais-Jarvis
+Kent Heberer
+Marisol A Ramirez
+Peter D Guarino
+Jared W Magnani
+Alan S Go
+Lei Yan
+Sathish Kumar Perumal
+Raj K Goyal
+Melinda Amornyard
+Jinsook Son
+Gary C Curhan
+Deidra C Crews
+Shubha Priyamvada
+Shriram Nallamshetty
+Annika Hebbe
+Ramsey Cheung
+Alice Babin
+Hashem B El-Serag
+Scott C Thomson
+Xuan-Mai T Nguyen
+Marc P Bonaca
+Steven E Nissen
+Thomas A Bayer
+Brendan M Everett
+Willy Marcos Valencia
+Amy Claxton
+Mark Tripputi
+George Hripcsak
+Andrew D Siderowf
+Luis Tulloch-Palomino
+Nida Firdous
+Donald R Miller
+Tanya M Laidlaw
+Lois A Katz
+M Loviscach
+Michael F McLemore
+Andrea Mari
+Antonio Carolei
+Yuehua Li
+Binu V John
+Perica Davitkov
+Amber E Johnson
+Stephen W Waldo
+Natalia Zaozerska
+Rishi K Wadhera
+Erik N Hansen
+Matthew Calumpit
+Dan-Vinh Nguyen
+Zachary J Kunicki
+Ethan Alt
+M Shawn McFarland
+T Alp Ikizler
+John R Saltzman
+Bruce M Psaty
+Jay Giri
+G Gaich
+Ying Q Chen
+Jindrich Spinar
+Anne R Meyer
+Phyo T Htoo
+João Pedro Ferreira
+Hubert H Fernandez
+Ray Stokes Peebles
+Arya Aminorroaya
+Michael Mauer
+Christos S Mantzoros
+Dae Hyun Kim
+Dennis Jensen
+Meera Harhay
+Jose Walter Cabrera Honorio
+Lucas M Donovan
+J Antonio Gutierrez
+David R Saxon
+Anna Goebel
+David K Simon
+Omar Santana-Sánchez
+Rebekah J Walker
+Yejee Lim
+Mario Cristancho
+Petra Popovics
+Jared A Weis
+D Jagasia
+H M Said
+Ashley Y Wu
+Namrita Trivedi
+Barry M Brenner
+Daniel Lindholm
+Morgan E Grams
+Fei Ye
+Takara L Stanley
+James J McGinty
+Debra Benator
+K Zhao
+Mary Jane Nettles
+Eleni Pilitsi
+Kai Zhang
+Robert L Raffai
+Chelsi D Cassilly
+Carol Simons
+Arnaud D Kaze
+Nana Pogosova
+Natasha Dave
+Robert C Oh
+Kjersti Rich
+Neil R Powe
+Seema Saksena
+Ron C Hoogeveen
+Waddah A Alrefai
+Sanjiv J Shah
+Jennifer Inra
+Aline F Pedroso
+Fei Dai
+Jennifer M Primack
+Marta Zarandi
+Floyd W Burke
+Hermes J Florez
+Nsikak R Ekanem
+Leo Feferman
+Tengjiao Cui
+Jieyan Wang
+Medha Priyadarshini
+Haibo Wang
+Terry Unterman
+Prakash Deedwania
+Ana M Palacio
+Jeffrey S Gonzalez
+Claudio Perez-Leighton
+Karuna Rasineni
+Michael J Barry
+Gary A Ford
+Kristen M Kulasa
+Joseph Spengler
+Pardeep S Jhund
+Jose R Gonzalez-Juanatey
+Bradley R Newcomer
+Ghazala O'Keefe
+Matthew R Hayes
+Camelia Burciu
+Kendrick Murphy
+Seng Chan You
+Robert J Glynn
+Oltjon Albajrami
+Faiez Zannad
+Matthew J Belanger
+Christopher Hupfeld
+Alexander R Chang
+Suzanne Craft
+Kerri L Cavanaugh
+Ana I Maldonado
+Karen Servilla
+Rodger A Liddle
+Jan Basile
+Michael Böhm
+Christian M Warren
+Hidekazu Tsukamoto
+Arielle Gabalski
+Jaroslaw Drozdz
+Jonathan D Brown
+Sakeneh Zraika
+Nancee V Waterbury
+Alice Jackson
+Matthew R Moll
+John R Marler
+Guo Wei
+Joshua H Atkins
+Neha Bapatla
+Mauricio G Cohen
+Christopher T Rentsch
+Yumei Cao
+Amanda B Watters
+Huaibo Zhang
+David H Au
+Octavia Pickett-Blakeley
+Sara J Couture
+Melanie R Jay
+Wajd Alkabbani
+Brian Ferolito
+Kamal Henderson
+Marlene A Wilson
+Dmitry Kondrikov
+Bijan Pesaran
+David C Wheeler
+Andrew V Schally
+Sharon A Macwan
+Dennis T Villareal
+Benjamin M Scirica
+Cody Rutledge
+Maryrose P Sullivan
+J David Spence
+Kyra A Shelton
+Steven M Asch
+Andrew J Morris
+Dawn C Schwenke
+Ryan P Ceddia
+Milton Packer
+Michelle Lee
+Hanifah Davis
+Douglas P Kiel
+Jun Nagai
+David W Oslin
+Marco Antonio Alcocer-Gamba
+Janinne Ortega-Montiel
+Nadia Giannetti
+Jamie Calma
+Ryan Bremseth-Vining
+Kyle Riedmann
+Josef Coresh
+Nir Giladi
+Mikhail N Kosiborod
+Stephen Burgess
+Alfred L Fisher
+Marc A Suchard
+Nirav Patel
+Leo F Buckley
+Susan Phillips
+Elizabeth M Rhea
+P Mason McClatchey
+Jason M Samuels
+Natalie Koury Wissman
+Wayne Clark
+Hiddo J L Heerspink
+John J V McMurray
+Rebecca L Hull-Meichle
+Bela Merkely
+Julia Browne
+Biykem Bozkurt
+Barry Wall
+Fatima Cody Stanford
+Richard M Breyer
+Roberto Kalil
+Kristy Ou
+Victor C Shi
+Gary Meininger
+Mei-Chiung Shih
+Cong Guo
+Andrew Buelt
+Jie Fan
+Gabor Halmos
+Natalia Lopez
+Karine Suissa
+Barbara Gulanski
+Anastassia Amaro
+Bethany A Carboneau
+Frank B Hu
+Peter Reaven
+Violet S Lagari
+Michael Zile
+Donald D Anthony
+Sean J Iwamoto
+Olivier Rascol
+Faraaz A Shah
+Inder Anand
+Jennifer A Teske
+Daniel R Katzenberger
+Elsa Diaz
+Julia M Akeroyd
+Erica M Garner
+Scott M Damrauer
+Sean P Collins
+Robert L Seilheimer
+Linda Tran
+Young Chul Kim
+Martin Lefkowitz
+Brett A Kaufman
+Liang Chen
+Matthew Spann
+Suleiman Al Ashi
+Mark W Parsons
+Jasmohan S Bajaj
+Andrew S Levey
+Nicholas Kenyon
+Orlando M Gutiérrez
+Varsha Singh
+Minjin Lee
+William A Banks
+Rosita Zakeri
+Padmini Selvaganesan
+Teguru Tembo
+Connor C Pfister
+Kristina M Utzschneider
+Ramesh Bellamkonda
+Karleyton C Evans
+Sunder Mudaliar
+James L Rudolph
+Roger Ho
+Konstantinos Stavropoulos
+Aurelio Galli
+Mackenzie K Honeycutt
+Ricardo Correa-Rotter
+Sara Sterling
+David M Charytan
+Shoshana H Ballew
+David Sim
+Jenna Klimovich
+Jeph Herrin
+Brianna Shinn
+Michael G Shlipak
+Kelly C Allison
+Kevin Redding
+Elsa S Strotmeyer
+Marc Froissart
+Andrea L Cherrington
+Rita Bottino
+Stefan P Janssens
+John Michael Gaziano
+James Januzzi
+Joshua A Boyce
+David J Maron
+Suzanne Oparil
+Gerald J Taborsky
+Melanie Scott
+Sabyasachi Sen
+Patrick Schloemer
+Joanne K Tobacman
+Harold P Adams
+Vasco Pontinha
+Eric A Macklin
+Hannah Mathew
+Chintan V Dave
+Kirtipal Bhatia
+Mohamed Omer
+Daniel Cotton
+Nathorn Chaiyakunapruk
+Nicole V Deville
+Douglas K Owens
+Roger D Reidelberger
+William B Feldman
+Kenneth Cusi
+H M James Hung
+Andrew Brown
+Kyong-Mi Chang
+Valentina Guatibonza-García
+Michelle M Estrella
+Xiaoxin X Wang
+Jincheng Shen
+Irene E Schauer
+Ahmed M Elmansi
+Matthew R Allen
+Gregory T Cross
+João Sérgio Neves
+Corinna Koebnick
+Kyle Fraser
+Jefferson L Triozzi
+Bruce Coull
+Jeremy Pettus
+Carol A Casey
+Kelly Cho
+Atsukazu Kuwahara
+Benjamin Viernes
+Carolyn S P Lam
+Nathan D Putz
+Yukiomi Nakade
+Inbal Sapir
+Joanne C Beer
+Sergio Perrone
+Atheendar S Venkataramani
+Elias J Dayoub
+Varman T Samuel
+Tamar Sofer
+Kavish R Patidar
+Jesse C Christensen
+Janet V Diaz
+Taylor Sprague
+Shira Yun
+Evan D Rosen
+Elena Barengolts
+Kieren J Mather
+Caroline M Tanner
+Jun Liu
+John R Petrie
+Wael Ghaly
+Michail Kokkorakis
+Moshe Levi
+Amy C Justice
+Eric A Schwartz
+Geetu Raheja
+Yogesh N V Reddy
+Fatima Rodriguez
+Daniel Anthony DiLeo
+Yuntian Liu
+Michael J Bartel
+Pandora L Wander
+Yasushi Sakata
+Rohit Patel
+Bing Lu
+Henry B Burch
+Antea DeMarsilis
+Maria Vera-Nunez
+Christa Curtis
+Joachim H Ix
+Jagriti Upadhyay
+Ryan Marks
+Hiroyuki Tsutsui
+Alfred K Cheung
+Judith G Regensteiner
+Omar Mesarwi
+Jon Clardy
+Soumya Nagesh
+Martin P Lefkowitz
+Mathijs C Bunck
+Thomas H Leung
+Thomas Delate
+June Zhou
+Leonid V Zingman
+Martina Brueckmann
+Vilmundur Gudnason
+Bruno Guerci
+Erica Eaton
+Alena Shostak
+Daniela Sierra-Hernandez
+Howard Dittrich
+Pradeep Mutalik
+Zahir Kanjee
+Waleed Al Habeeb
 Dhruv Mahtta
+Khalidur Rahman
+Akshay S Desai
+M A Gama-Sosa
+D Melle-Milovanovic
+Ashok Balasubramanyam
+Salim S Virani
+Julie M Paik
+Luigi Gnudi
+Yang Ou
+Munhyung Bae
+Qiang Shu
+Michael Steffes
+Kelli L Boyd
+Helen A Goodluck
+Raj Shah
+Robert E Boucher
+Sungho Bea
+Susan Redline
+Chung-Chou H Chang
+Basma N Fattaleh
+Stavros Drakos
+Fahim Abbasi
+Winnie Huang
+Florian Boenner
+Joshua P Thaler
+Nancy J Shen
+Matthew J Crowley
+Weisong Zhou
+Melissa H Bloodworth
+Supriya Sridhar
+Hua-Chang Chen
+Carl J Lavie
+Nicholas Wettersten
+Stephen J Nicholls
+Guadalupe Garcia-Tsao
+Khaled Draghmeh
+R Stokes Peebles
+Gyorgy Baffy
+Matthew F Yuyun
+Jeffrey M Karp
+Peter W F Wilson
+J V Pardo
+Stuart J Pocock
+Tatyana Shamliyan
+Edward J Boyko
+Avik Ray
+Scott L Hummel
+Dustin Mayfield
+Lawrence Baruch
+Jacy L Kubik
+Elizabeth M Vaughan
+Theodoros Stylianides
+Shoko Sawano
+Dong D Wang
+Valerie L Arends
+Isabel A Hujoel
+Mabel Lopez
+James E Tcheng
+C E Pothier
+Gerald W Dryden
+Srinath Adusumalli
+Paul G Thomes
+Scott Bull
+Bilgunay Ilkin Safa
+Prasanth K Chelikani
+Nathalie Esser
+Sanjay Kaul
+Hanna M Ollila
+Henry R Kranzler
+Noah S Philip
+Christy Capone
+Jason A Dominitz
+Norman L Stockbridge
+Guoqiang Gu
+Angela Zielinski
+John T Walker
+Michel Jadoul
+Caroline F Byrne
+N Zeng
+Medhi Wangpaichitr
+Dragos Vinereanu
+Sebastian Niezen
+James M Isbell
+Steve V Edelman
+Robert G Nelson
+Payam Fathi
+Christina Magnussen
+Harlan M Krumholz
+Joshua Norris
+Willy M Valencia
+Philip S Tsao
+Volker Vallon
+Michael Throolin
+Malissa M Warren
+David M Nathan
+Jimena Tatiana Hathaway
+Ikuo Kato
+Samuel T Kuna
+Scott A Soleimanpour
+Karen Kimura
+Konstantinos N Aronis
+William L Lowe
+C Robb Flynn
+Valerie F Ricciardi
+Zachary Ranta
+Nikolaos Perakakis
+Rohan Khera
+Karen M D'Souza
+Darae Ko
+Tom Greene
+Sushama K Sreedhara
+Olivia M Hopton
+Mahboob Rahman
+Irving Vidaurre
+Megan M Cook
+Chelsea Rutagengwa
+Garth W Strohbehn
+Augustine Takyi
+Wen-Chih Wu
+Huiping Zhou
+Scott Cohen
+Jai Moo Shin
+Naveed Sattar
+Samuel Herberg
+Jennifer A Jende
+Maria Crespo-Masip
+Lawrence S Phillips
+James E Blevins
+A Burke Gurney
+Angela Radulescu
+Laura A Petersen
+Masahiro Murakami
+Jian Zhang
+Stefan D Anker
+Vincent Wu
+Terrence Michael A Litam
+Mohammed Najeeb Osman
+Alessandro Doria
+Alexander Chang
+Gitanjali Srivastava
+Allison Carilli
+Kim Hansen
+Walid F Gellad
+Cynthia Delgado
+Keith C Chan
+Rama K Mallampalli
+Samantha Budd Haeberlein
+Koji Maruta
+Tammy Lo
+Ajay Sood
+Luca Szalontay
+R Harsha Rao
+M Doumas
+Chelsea E Hawley
+Vinh Nguyen Pham
+Iyas Daghlas
+Scott J Belsley
+Lars H Lund
+Anthony R Angueira
+David B Mount
+Jennifer C Dunn
+Yanmei Guo
+Erik J Groessl
+Elliott Lowy
+Tao Liu
+Traci M Bartz
+Wei Sha
+Susan L Furth
+Martin Buysschaert
+Sushama Kattinakere Sreedhara
+Vivian Cristofaro
+J Scott Daniels
+Alex J Chang
+Edison Tsui
+Aoife Iaria
+Mary Ganguli
+Ann Marie Householder
+Adeera Levin
+Manuel Blandino-Rosano
+Greg Poffenberger
+Matthew W Haemmerle
+Anabel Lin
+Shinji Toki
+Heming Wang
+Xianyang Zhang
+Julianna Mastrorilli
+Ravi Choxi
+Mauro Moscucci
+W Bryan Wilent
+Katherine R Simon
+Stephen S Rich
+Xianzhong Ding
+Muthiah Vaduganathan
+Eldrin F Lewis
+Ivy Samuels
+Orly Vardeny
+Dina H Griauzde
+Junbo Ge
+Susan Crowley
+Quinn S Wells
+Rebecca L Hull
+Ulrica Wilderäng
+Catarina Vale
+Magdolna Kovacs
+Edimar Bocchi
+Raymond C Pasek
+Suwan Oh
+Kasia J Lipska
+Octavia Pickett-Blakely
+Valeria Gutierrez de Piñeres
+Yu-Xiao Yang
+Kusum K Kharbanda
+Wenke Hwang
+Reina Armamento-Villareal
+Edward Villa
+Yanwen Xu
+Masako Abney
+Tina V Hartert
+Markus M Rinschen
+Peter Carson
+Sergey N Tereshchenko
+Daniel A Franco
+Bärbel Rohrer
+Lisa Chastain
+Louise Mawn
+Mark Rusznak
+Marc Suchard
+Mohamad Mokadem
+Hylton V Joffe
+Cyrus R Mehta
+R R Henry
+Blair J Ellis
+Scott L DuVall
+James R Sowers
+Magnus Petersson
+Alvin Haver
+Karen A Hicks
+Maureen Gannon
+Darshan Khangura
+Prabhleen Singh
+Liming Qiu
+Mohammad Shadab Siddiqui
+Thao D V Le
+Iain Squire
+George Bakris
+Gabriella Maze
+Balvindar Singh
+Amir Qaseem
+Anna Korpak
+Angela Enriquez
+Carolina L Haass-Koffler
+Katherine N Bachmann
+Deborah J Wexler
+Ajar Kochar
+Thomas Eschenhagen
+Gregory M Cole
+Ony Araujo Galdino
+Caroline M Apovian
+Chunhua Dai
+Peter Johann Raubenheimer
+Hui Nian
+Elvira D'Andrea
+Steven K Grinspoon
+Helen Tesfaye
+Marie Kerr
+Martha Kubik
+Erasmus Bachus
+Jennie Young
+Thomas Severin
+Billy Dunn
+Lorraine B Ware
+LiMei Qin
+George N Ioannou
+Ajaykumar Rao
+Erin E Thompson
+Jennifer B Green
+Ilya Golovaty
+Jorge Antonio Gutierrez
+William Aronson
+Julie A Lynch
+Miklos Jaszberenyi
+Sumit Bhattacharyya
+Lok Hin Lee
+Ellis R Levin
+Jonathan D Kaunitz
+Amer Joseph
+Poorvika Babu
+D L Bhatt
+Sophia L Campbell
+Christopher P Cannon
+Takuya Inoue
+Robert A Adler
+Stephen P Fortmann
+Michelle T Lee
+George Capuano
+John E McGeary
+Lovedeep S Dhingra
+Martin B Leon
+Hiroshi Mashimo
+Juan Esteban Gomez-Mesa
+McKenna Nevers
+Mixael Zirio Mustafa
+Catherine M Viscoli
+Raymond Q Migrino
+Mina P Ghatas
+Kevin D Niswender
+Kalpana Velmurugan
+Vincent Lo Re
+Bindiya Thakkar
+Adriana M Hung
+Annaliese Widmer
+Barbara M Brooks-Worrell
+P Michael Ho
+Mitchell A Psotka
+David J Papke
+Lei Zhao
+Adriana Hung
+Amy C Engevik
+Vasilios Papademetriou
+Dan Wang
+Jeffry S Nyman
+Kate Lillegard
+Guang-Yu Yang
+Katherine N Cahill
+Nwamaka D Eneanya
+Helen Petrovitch
+Ron Bouchard
+Claudia S Tamayo-Torres
+Michael A Tsoukas
+Sunder Raj D Mudaliar
+Jacqueline M Ho
+Conner R Hill
+Andrew Yuhas
+Adrienne G Randolph
+Rafael Diaz
+Christopher C Thompson
+Kusum Kharbanda
+Victoria G Weis
+Catherine Vu
+Brian T Layden
+S Nissen
+Stefan Blankenberg
+Gai-Linn K Besing
+Adrian F Hernandez
+Christopher W Seymour
+Arantxa Ramirez-Cisneros
+James Xiao
+Stefano Del Prato
+Madan Kumar Arumugam
+Christoph Wanner
+Carolina M Pusec
+Michael L Niehoff
+Dengming Lai
+Connie M Rhee
+Abdulla A Damluji
+Sina A Gharib
+Nisha Bansal
+David Tanne
+Aristotle G Leonhard
+Leon Luong
+Patrizia M Germano
+David J Brooks
+Elizabeth A Cook
+William E Snyder
+Marc A Pfeffer
+Konstantinos A A Douglas
+Javed Butler
+Sadhana Kanoo
+Angeline Fry
+Margaret F Prescott
+Alexander T Sandhu
+Eric Brown
+William Parsons
+James C Fang
+Christopher M O'Connor
+Shanthi Srinivasan
+Mary Korytkowski
+Maritza J Romero
+Anthony E Lang
+Joao Pedro Werneck-De-Castro
+Yingying Sang
+Kueiyu Joshua Lin
+Gregory G Ginsberg
+Jason A Egge
+Yuk-Lam Ho
+Gilles R Dagenais
+Michael R Jaff
+Vlado Perkovic
+Ronald B Postuma
+Robert M Swift
+Ron L Prigeon
+Kristine D Gu
+Catherine Dupuy
+Muhammad Nauman Jhandier
+Matthew T Stier
+Yoshio N Hall
+William J O'Brien
+Yshai Yavin
+Maria L Golson
+Elham Mosleh
+Anton E Ludvik
+Andrew Chang
+Masafumi Kitakaze
+Rehana Akter
+Idris Yakubu
+Casey H Halpern
+Nuzulul Kurniansyah
+Anna Gavrieli
+Seth Truran
+Dick de Zeeuw
+Clair Blacketer
+Kalyani Raravikar
+Medha Munshi
+Hong Zhang
+Marijana Vujkovic
+Hayden B Bosworth
+Phyllis M Thangaraj
+Michael W Holliday
+W A Banks
+Tien Dam
+Ryan M Sumrell
+Yanping Li
+Rodica Pop-Busui
+Iahn Cajigas
+Jacob A Doll
+Adam P Bress
+J Eng
+Layla A Abushamat
+Vivian P Douglas
+Anne N Thorndike
+Karla C Hurt
+Seth J Baum
+Christopher M Kramer
+David Wang
+Huang-Ge Zhang
+Gregory G Schwartz
+Julio A Chirinos
+Elvis A Akwo
+Edwina Choung
+RuiJun Chen
+Min Zhuo
+Qianni Hu
+Cameron Schlegel
+Erin R Cohen
+Paulus Kirchhof
+Béla Merkely
+Stéphanie B Mayer
+Sasidhar Uppuganti
+Eric Davidson
+Michael Shawn McFarland
+Dan Eisenberg
+Xiaojun Ouyang
+Daniel Sanford
+Clifford Qualls
+Nihar R Desai
+Timo Rieg
+Kenneth W Mahaffey
+Haiqing Li
+Jing Luo
+Panupong Hansrivijit
+Ferenc G Rick
+Yuji Oe
+Arijeet K Gattu
+Karly Kroeten
+Jose R Gonzalez Juanatey
+Peter D Reaven
+Dhiren Patel
+Young-Hoon Nho
+Fabrizio Stocchi
+Chunli Feng
+James R Goldenring
+Arpi H Roach
+William C Cushman
+Kathryn Hurren
+Craig J McClain
+Dawn Scott
+Jordana B Cohen
+Juliana Barr
+Marcela Brissova
+Shahnaz Sultan
+Janani Rangaswami
+Darian T Carroll
+Abhay K Varma
+William A Pace
+Joao Pedro Ferreira
+Alexander C Peterson
+Shari L Targum
+Ashwin S Nathan
+Stefan Janssens
+Amit Goel
+Robert J Temple
+Ian H de Boer
+Amal Adra
+Sankar Navaneethan
+Felipe Martinez
+Ph Gabriel Steg
+Kyungah Im
+Vijay Chopra
+Dolores M Cortez
+J R Goldenring
+Kamal Rahmouni
+Karen Jerome-Zapadka
+Peter Kolkhof
+Anastasia-Stefania Alexopoulos
+Taeho Greg Rhee
+Bertram Pitt
+Garima Arora
+John R Teerlink
+Mitchell L Schubert
+Gurkirat S Brar
+Michael C Wang
+Meg J Jardine
+Kevin I Duan
+Cherylyn Beckey
+Jason D Downey
+Brendan T Keenan
+John R Koethe
+David DeMets
+Chandrashekar Bohra
+P Roussos
+Jared D Slattery
+Amy Lo
+Gary D Foster
+Stephen M Mongovin
+Mihaela Aslan
+Amanda Howard-Thompson
+Silvio E Inzucchi
+Eunyoung Choi
+Sherry Milfred-LaForest
+Haider J Warraich
+Cameron Martino
+Brian Engelhardt
+Dan Dobreanu
+Sridharan Raghavan
+Alip Borthakur
+Brent Freeman
+J M Meyer
+Jinlin He
+Sophia H Hox
+Abdo Asmar
+Vera Yakovchenko
+Matina Kouvari
+Nuala J Meyer
+Inuk Zandvakili
+Yunshan Liu
+Jan Belohlavek
+Mohamad Karnib
+Hermes Jose Florez
+Bridget DiPrisco
+Perry Taylor
+Dawn C Newcomb
+Friederike Cuello
+Sandra Alvarez Calvillo
+Ann M Spungen
+Rona Zhou
+Edouard L Fu
+Amber J Hackstadt
+Marianthi Kavelidou
+Christopher Jacobs
+Jack A Allan
+Shari S Rogal
+Walter N Kernan
+Tara Fox
+Jennifer Meyer Reid
+Mokshad Gaonkar
+Danielle L Graham
+Elisabetta Patorno
+Neda Rasouli
+Janet Schnee
+Rosette J Chakkalakal
+Eduardo Tolosa
+Margaret Tiktin
+James Sall
+Jerome I Rotter
+Ashraf S Gorgey
+Jennifer R Kramer
+Konstantinos Imprialos
+Sameed Ahmed M Khatana
+Ronald L Prigeon
+Joshua R Willard
+Alese E Halvorson
+Jingmao Li
+J D Kaunitz
+Christopher M Cirnigliaro
+Georg Hahn
+Claudio Gimpelewicz
+Tekla Smith
+Heidi J Silver
+Jayakumar Sahadevan
+Elizabeth A Lawson
+Laura Mauri
+Marguerite Daus
+Gabriella A Tagliapietra
+Shruti M Gandhi
+Michael J Ryan
+Thomas A Wadden
+Souvik Sen
+Yiwen Yao
+Zhi Zhao Liu
+Elysa M Wolf
+Dawn Kleindorfer
+Ashley A Smith
+Mauro Gori
+Digna R Velez Edwards
+Violet Lagari
+Robert Greevy
+David J Schmit
+Sydney E Hartsell
+Sandhya S Thomas
+Wonkyung Choi
+Kelly Cooper-Cox
+Noor Abdulhameed
+Yuhan Lee
+Piotr Ponikowski
+Andrew D Dodson
+Suzanna W Shieh
+Joseph R Pisegna
+Emily H Trittschuh
+Magnus O Wijkman
+Utibe R Essien
+Carol Pollock
+John M Stafford
+David E Cummings
+Adel Rizkala
+Y Akiba
+K C Lloyd
+Sergio V Perrone
+Elizabeth M Bauer
+Scott Rothenberger
+Yilin Liang
+Kathryn M Hurren
+Shaun Wen Huey Lee
+Michele Senni
+Arthur Swislocki
+Dae-Joong Kang
+Anders Grubb
+Phillip B Hylemon
+C Michael Gibson
+Craig W Lindsley
+Jane E B Reusch
+Brian L Claggett
+Zsolt Bagi
+Patricia Underwood
+Michael Fuchs
+Aline Pedroso Camargos
+Ritikaa Khanna
+Gerjan Navis
+Peter N Peduzzi
+Nguyet T Nguyen
+Russell L Rothman
+Huiyong Yin
+Filipe A Moura
+Alvin C Powers
+João P Ferreira
+Barry A Borlaug
+William A Bauman
+Manfredi Rizzo
+Michael F LaFountaine
+Jorge Thierer
+Ryan D Morrison
+Severine Bompoint
+Scott D Solomon
+Mark Wilson
+Linus T Tsai
+James D Chappell
+Evan J Kyzar
+Matthew Lane
+Christopher M Ryan
+Petr Jansky
+Naman S Shetty
+William Duckworth
+Gerasimos Filippatos

@@ -1,244 +1,272 @@
 Source_cluster,Target_cluster,count
-anti obesity agents; gastric bypass; bariatric surgery; gastrointestinal microbiome (Cluster 27),diabetes mellitus type; anti obesity agents; glucagon like peptide; differentiation factor (Cluster 3),2
-anti obesity agents; gastric bypass; bariatric surgery; gastrointestinal microbiome (Cluster 27),glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),1
-anti obesity agents; gastric bypass; bariatric surgery; gastrointestinal microbiome (Cluster 27),heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),1
-appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 18),1
-appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),1
-appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),glucagon like peptide; bariatric surgery; fatty acid transport; african american (Cluster 37),1
-appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),glucagon like peptide; receptor agonists; hypoglycemic agents; diabetes mellitus (Cluster 16),1
-appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),insulin resistance; glucagon like peptide; receptor agonists; alcohol drinking (Cluster 32),1
-appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),insulin secreting; cystic fibrosis; pluripotent stem; growth hormone releasing (Cluster 13),1
-appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),1
-blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 51),delivery health care; diabetic nephropathies; diabetes mellitus; hypoglycemic agents insulin (Cluster 30),1
-blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 51),diabetes mellitus type; brain gut axis; hypoglycemic agents; gastrointestinal microbiome (Cluster 36),2
-blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 51),glucagon like peptide; bariatric surgery; fatty acid transport; african american (Cluster 37),1
-blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 51),glucagon like peptide; receptor agonists; hypoglycemic agents; diabetes mellitus (Cluster 16),2
-body composition; muscle skeletal; weight loss; absorptiometry photon (Cluster 29),diabetes mellitus type; anti obesity agents; glucagon like peptide; differentiation factor (Cluster 3),1
-body composition; muscle skeletal; weight loss; absorptiometry photon (Cluster 29),diabetes mellitus type; disease models; sodium glucose transporter; motor activity (Cluster 47),1
-body composition; muscle skeletal; weight loss; absorptiometry photon (Cluster 29),gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),1
-body composition; muscle skeletal; weight loss; absorptiometry photon (Cluster 29),glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),1
-body composition; muscle skeletal; weight loss; absorptiometry photon (Cluster 29),glucagon like peptide; insulin resistance; dipeptidyl peptidase; acids omega (Cluster 12),1
-body composition; muscle skeletal; weight loss; absorptiometry photon (Cluster 29),glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),1
-body composition; muscle skeletal; weight loss; absorptiometry photon (Cluster 29),glucagon like peptide; receptor agonists; hypoglycemic agents; spinal cord (Cluster 5),3
-clinical trials topic; metabolic syndrome renal; cardiovascular diseases; insufficiency chronic (Cluster 20),diabetes mellitus type; hypoglycemic agents; sulfonylurea compounds; blood glucose (Cluster 2),3
-clinical trials topic; metabolic syndrome renal; cardiovascular diseases; insufficiency chronic (Cluster 20),fatty liver disease; non alcoholic; rats wistar; high fat (Cluster 46),1
-clinical trials topic; metabolic syndrome renal; cardiovascular diseases; insufficiency chronic (Cluster 20),heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),2
-delivery health care; diabetic nephropathies; diabetes mellitus; hypoglycemic agents insulin (Cluster 30),gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),1
-delivery health care; diabetic nephropathies; diabetes mellitus; hypoglycemic agents insulin (Cluster 30),glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),2
-delivery health care; diabetic nephropathies; diabetes mellitus; hypoglycemic agents insulin (Cluster 30),memory disorders; alzheimer disease; body weight; hypoglycemic agents (Cluster 39),2
-diabetes mellitus type; anti obesity agents; glucagon like peptide; differentiation factor (Cluster 3),body composition; muscle skeletal; weight loss; absorptiometry photon (Cluster 29),1
-diabetes mellitus type; anti obesity agents; glucagon like peptide; differentiation factor (Cluster 3),glucagon like peptide; diabetes mellitus type; peptides hypoglycemic agents; drug overdose (Cluster 34),1
-diabetes mellitus type; anti obesity agents; glucagon like peptide; differentiation factor (Cluster 3),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 31),1
-diabetes mellitus type; anti obesity agents; glucagon like peptide; differentiation factor (Cluster 3),glucose transporter inhibitors; diabetes mellitus type; dipeptidyl peptidase iv; insufficiency chronic (Cluster 33),1
-diabetes mellitus type; anti obesity agents; glucagon like peptide; differentiation factor (Cluster 3),heart failure; renal insufficiency chronic; diabetes mellitus type; sodium glucose (Cluster 17),1
-diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),1
-diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),diabetes mellitus type; anti obesity agents; glucagon like peptide; differentiation factor (Cluster 3),1
-diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),diabetes mellitus type; disease models; sodium glucose transporter; motor activity (Cluster 47),1
-diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),4
-diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),diabetes mellitus type; hypoglycemic agents; sulfonylurea compounds; blood glucose (Cluster 2),1
-diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),fatty liver disease; non alcoholic; rats wistar; high fat (Cluster 46),2
-diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),4
-diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),glucagon like peptide; insulin secretion; weight loss; diabetes mellitus (Cluster 41),1
-diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),1
-diabetes mellitus type; disease models; sodium glucose transporter; motor activity (Cluster 47),diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),1
-diabetes mellitus type; disease models; sodium glucose transporter; motor activity (Cluster 47),gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),1
-diabetes mellitus type; disease models; sodium glucose transporter; motor activity (Cluster 47),glucagon like peptide; bariatric surgery; fatty acid transport; african american (Cluster 37),1
-diabetes mellitus type; disease models; sodium glucose transporter; motor activity (Cluster 47),glucagon like peptide; receptor agonists; hypoglycemic agents; diabetes mellitus (Cluster 16),1
-diabetes mellitus type; disease models; sodium glucose transporter; motor activity (Cluster 47),insulin resistance; glucagon like peptide; receptor agonists; alcohol drinking (Cluster 32),2
-diabetes mellitus type; disease models; sodium glucose transporter; motor activity (Cluster 47),like peptide receptor; sodium glucose transporter; diabetes mellitus type; hypoglycemic agents (Cluster 23),3
-diabetes mellitus type; disease models; sodium glucose transporter; motor activity (Cluster 47),peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),1
-diabetes mellitus type; disease models; sodium glucose transporter; motor activity (Cluster 47),sodium glucose transporter; diabetes mellitus type; dipeptidyl peptidase; diabetic nephropathies (Cluster 21),7
-diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),clinical trials topic; metabolic syndrome renal; cardiovascular diseases; insufficiency chronic (Cluster 20),3
-diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),delivery health care; diabetic nephropathies; diabetes mellitus; hypoglycemic agents insulin (Cluster 30),2
-diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),1
-diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),glucagon like peptide; bariatric surgery; fatty acid transport; african american (Cluster 37),2
-diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),glucagon like peptide; diabetes mellitus type; receptor agonists; hypoglycemic agents (Cluster 28),5
-diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 31),3
-diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),glucagon like peptide; receptor agonists; diabetes mellitus type; sodium glucose (Cluster 19),8
-diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),glucagon like peptide; receptor agonists; hypoglycemic agents; diabetes mellitus (Cluster 16),4
-diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),glucose transporter inhibitors; diabetes mellitus type; dipeptidyl peptidase iv; insufficiency chronic (Cluster 33),6
-diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),heart failure; renal insufficiency chronic; diabetes mellitus type; sodium glucose (Cluster 17),8
-diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),like peptide receptor; sodium glucose transporter; diabetes mellitus type; hypoglycemic agents (Cluster 23),13
-diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),peptide receptor agonists; glucagon like peptide; diabetes mellitus type; hypoglycemic agents (Cluster 14),6
-diabetes mellitus type; hypoglycemic agents; renal insufficiency chronic; body composition (Cluster 7),sodium glucose transporter; diabetes mellitus type; dipeptidyl peptidase; diabetic nephropathies (Cluster 21),7
-diabetes mellitus type; hypoglycemic agents; sulfonylurea compounds; blood glucose (Cluster 2),diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),1
-diabetes mellitus type; hypoglycemic agents; sulfonylurea compounds; blood glucose (Cluster 2),glucagon like peptide; diabetes mellitus type; receptor agonists; hypoglycemic agents (Cluster 28),1
-diabetes mellitus type; hypoglycemic agents; sulfonylurea compounds; blood glucose (Cluster 2),glucagon like peptide; receptor agonists; diabetes mellitus type; sodium glucose (Cluster 19),1
-diabetes mellitus type; hypoglycemic agents; sulfonylurea compounds; blood glucose (Cluster 2),glucagon like peptide; receptor agonists; hypoglycemic agents; diabetes mellitus (Cluster 16),1
-diabetes mellitus type; hypoglycemic agents; sulfonylurea compounds; blood glucose (Cluster 2),like peptide receptor; sodium glucose transporter; diabetes mellitus type; hypoglycemic agents (Cluster 23),1
-diabetes mellitus type; hypoglycemic agents; sulfonylurea compounds; blood glucose (Cluster 2),signal transduction; insulin resistance; diabetes mellitus; models biological (Cluster 38),1
-elderly resistance training; frail elderly; double blind method; kidney disease (Cluster 1),clinical trials topic; metabolic syndrome renal; cardiovascular diseases; insufficiency chronic (Cluster 20),1
-elderly resistance training; frail elderly; double blind method; kidney disease (Cluster 1),delivery health care; diabetic nephropathies; diabetes mellitus; hypoglycemic agents insulin (Cluster 30),1
-elderly resistance training; frail elderly; double blind method; kidney disease (Cluster 1),diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),1
-elderly resistance training; frail elderly; double blind method; kidney disease (Cluster 1),diabetes mellitus type; brain gut axis; hypoglycemic agents; gastrointestinal microbiome (Cluster 36),1
-elderly resistance training; frail elderly; double blind method; kidney disease (Cluster 1),fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 18),1
-elderly resistance training; frail elderly; double blind method; kidney disease (Cluster 1),glucagon like peptide; receptor agonists; diabetes mellitus type; sodium glucose (Cluster 19),2
-elderly resistance training; frail elderly; double blind method; kidney disease (Cluster 1),glucose transporter inhibitors; diabetes mellitus type; dipeptidyl peptidase iv; insufficiency chronic (Cluster 33),1
-elderly resistance training; frail elderly; double blind method; kidney disease (Cluster 1),heart failure; renal insufficiency chronic; diabetes mellitus type; sodium glucose (Cluster 17),2
-elderly resistance training; frail elderly; double blind method; kidney disease (Cluster 1),like peptide receptor; sodium glucose transporter; diabetes mellitus type; hypoglycemic agents (Cluster 23),1
-elderly resistance training; frail elderly; double blind method; kidney disease (Cluster 1),sodium glucose transporter; diabetes mellitus type; dipeptidyl peptidase; diabetic nephropathies (Cluster 21),5
-encephalitis garlic nanoparticles; inflammatory agents antioxidants; anti inflammatory; amino acid (Cluster 48),diabetes mellitus type; brain gut axis; hypoglycemic agents; gastrointestinal microbiome (Cluster 36),5
-encephalitis garlic nanoparticles; inflammatory agents antioxidants; anti inflammatory; amino acid (Cluster 48),fibroblast growth factors; progesterone receptors steroid; central nervous; gene expression regulation (Cluster 15),1
-encephalitis garlic nanoparticles; inflammatory agents antioxidants; anti inflammatory; amino acid (Cluster 48),insulin resistance; glucagon like peptide; receptor agonists; alcohol drinking (Cluster 32),3
-encephalitis garlic nanoparticles; inflammatory agents antioxidants; anti inflammatory; amino acid (Cluster 48),insulin secreting; cystic fibrosis; pluripotent stem; growth hormone releasing (Cluster 13),2
-encephalitis garlic nanoparticles; inflammatory agents antioxidants; anti inflammatory; amino acid (Cluster 48),peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),1
-fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 18),diabetes mellitus type; anti obesity agents; glucagon like peptide; differentiation factor (Cluster 3),1
-fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 18),fatty liver disease; non alcoholic; rats wistar; high fat (Cluster 46),4
-fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 18),glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),1
-fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 18),glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),1
-fatty liver disease; non alcoholic; rats wistar; high fat (Cluster 46),fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 18),3
-fatty liver disease; non alcoholic; rats wistar; high fat (Cluster 46),glucagon like peptide; receptor agonists; hypoglycemic agents; diabetes mellitus (Cluster 16),4
-fibroblast growth factors; progesterone receptors steroid; central nervous; gene expression regulation (Cluster 15),appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),2
-fibroblast growth factors; progesterone receptors steroid; central nervous; gene expression regulation (Cluster 15),blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 51),1
-fibroblast growth factors; progesterone receptors steroid; central nervous; gene expression regulation (Cluster 15),glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),1
-fibroblast growth factors; progesterone receptors steroid; central nervous; gene expression regulation (Cluster 15),glucagon like peptide; insulin secretion; weight loss; diabetes mellitus (Cluster 41),1
-fibroblast growth factors; progesterone receptors steroid; central nervous; gene expression regulation (Cluster 15),glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),1
-gastric bypass; bariatric surgery; roux en; glucose tolerance (Cluster 26),glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),1
-gastric bypass; bariatric surgery; roux en; glucose tolerance (Cluster 26),glucagon like peptide; insulin resistance; dipeptidyl peptidase; acids omega (Cluster 12),1
-gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),delivery health care; diabetic nephropathies; diabetes mellitus; hypoglycemic agents insulin (Cluster 30),1
-gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),gastric bypass; bariatric surgery; roux en; glucose tolerance (Cluster 26),1
-gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),glucagon like peptide; diabetes mellitus type; peptides hypoglycemic agents; drug overdose (Cluster 34),1
-gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),like peptide receptor; sodium glucose transporter; diabetes mellitus type; hypoglycemic agents (Cluster 23),1
-gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),signal transduction; insulin resistance; diabetes mellitus; models biological (Cluster 38),1
-glucagon like peptide; bariatric surgery; fatty acid transport; african american (Cluster 37),appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),1
-glucagon like peptide; bariatric surgery; fatty acid transport; african american (Cluster 37),diabetes mellitus type; disease models; sodium glucose transporter; motor activity (Cluster 47),1
-glucagon like peptide; bariatric surgery; fatty acid transport; african american (Cluster 37),insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),1
-glucagon like peptide; diabetes mellitus type; peptides hypoglycemic agents; drug overdose (Cluster 34),glucagon like peptide; insulin resistance; dipeptidyl peptidase; acids omega (Cluster 12),1
-glucagon like peptide; diabetes mellitus type; peptides hypoglycemic agents; drug overdose (Cluster 34),weight loss; body mass index; hypoglycemic agents; diabetes mellitus (Cluster 10),1
-glucagon like peptide; diabetes mellitus type; receptor agonists; hypoglycemic agents (Cluster 28),gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),2
-glucagon like peptide; diabetes mellitus type; receptor agonists; hypoglycemic agents (Cluster 28),glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),2
-glucagon like peptide; diabetes mellitus type; receptor agonists; hypoglycemic agents (Cluster 28),medication adherence; diabetes mellitus type; hypoglycemic agents; blood glucose (Cluster 4),1
-glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),1
-glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),glucagon like peptide; bariatric surgery; fatty acid transport; african american (Cluster 37),1
-glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 31),1
-glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),glucagon like peptide; receptor agonists; hypoglycemic agents; diabetes mellitus (Cluster 16),1
-glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),insulin resistance; glucagon like peptide; receptor agonists; alcohol drinking (Cluster 32),1
-glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),maternal nutritional physiological; diet western; tumor suppressor; neoplasm proteins (Cluster 24),1
-glucagon like peptide; insulin resistance; dipeptidyl peptidase; acids omega (Cluster 12),clinical trials topic; metabolic syndrome renal; cardiovascular diseases; insufficiency chronic (Cluster 20),2
-glucagon like peptide; insulin resistance; dipeptidyl peptidase; acids omega (Cluster 12),glucagon like peptide; diabetes mellitus type; peptides hypoglycemic agents; drug overdose (Cluster 34),1
-glucagon like peptide; insulin resistance; dipeptidyl peptidase; acids omega (Cluster 12),glucagon like peptide; diabetes mellitus type; receptor agonists; hypoglycemic agents (Cluster 28),1
-glucagon like peptide; insulin resistance; dipeptidyl peptidase; acids omega (Cluster 12),heart failure; renal insufficiency chronic; diabetes mellitus type; sodium glucose (Cluster 17),1
-glucagon like peptide; insulin resistance; dipeptidyl peptidase; acids omega (Cluster 12),peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),1
-glucagon like peptide; insulin secretion; weight loss; diabetes mellitus (Cluster 41),diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),1
-glucagon like peptide; insulin secretion; weight loss; diabetes mellitus (Cluster 41),glucagon like peptide; bariatric surgery; fatty acid transport; african american (Cluster 37),2
-glucagon like peptide; receptor agonists; diabetes mellitus type; sodium glucose (Cluster 19),fatty liver disease; non alcoholic; rats wistar; high fat (Cluster 46),1
-glucagon like peptide; receptor agonists; diabetes mellitus type; sodium glucose (Cluster 19),gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),1
-glucagon like peptide; receptor agonists; diabetes mellitus type; sodium glucose (Cluster 19),glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),1
-glucagon like peptide; receptor agonists; diabetes mellitus type; sodium glucose (Cluster 19),sodium glucose transporter; glucagon like peptide; kidney tubules proximal; diabetes mellitus (Cluster 42),1
-glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),1
-glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),fibroblast growth factors; progesterone receptors steroid; central nervous; gene expression regulation (Cluster 15),1
-glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),glucagon like peptide; bariatric surgery; fatty acid transport; african american (Cluster 37),1
-glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),glucagon like peptide; receptor agonists; diabetes mellitus type; sodium glucose (Cluster 19),2
-glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),glucagon like peptide; receptor agonists; hypoglycemic agents; diabetes mellitus (Cluster 16),4
-glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),insulin resistance; glucagon like peptide; receptor agonists; alcohol drinking (Cluster 32),2
-glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),like peptide receptor; sodium glucose transporter; diabetes mellitus type; hypoglycemic agents (Cluster 23),2
-glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),maternal nutritional physiological; diet western; tumor suppressor; neoplasm proteins (Cluster 24),1
-glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),peptide receptor agonists; glucagon like peptide; diabetes mellitus type; hypoglycemic agents (Cluster 14),1
-glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),sodium glucose transporter; diabetes mellitus type; dipeptidyl peptidase; diabetic nephropathies (Cluster 21),1
-glucagon like peptide; receptor agonists; hypoglycemic agents; diabetes mellitus (Cluster 16),glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),2
-glucagon like peptide; receptor agonists; hypoglycemic agents; diabetes mellitus (Cluster 16),insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),1
-glucagon like peptide; receptor agonists; hypoglycemic agents; spinal cord (Cluster 5),glucagon like peptide; diabetes mellitus type; peptides hypoglycemic agents; drug overdose (Cluster 34),1
-glucagon like peptide; receptor agonists; hypoglycemic agents; spinal cord (Cluster 5),glucose transporter inhibitors; diabetes mellitus type; dipeptidyl peptidase iv; insufficiency chronic (Cluster 33),1
-glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),body composition; muscle skeletal; weight loss; absorptiometry photon (Cluster 29),1
-glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),1
-glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 18),1
-glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),glucagon like peptide; bariatric surgery; fatty acid transport; african american (Cluster 37),5
-glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),glucagon like peptide; diabetes mellitus type; receptor agonists; hypoglycemic agents (Cluster 28),2
-glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),glucagon like peptide; receptor agonists; hypoglycemic agents; diabetes mellitus (Cluster 16),2
-glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),like peptide receptor; sodium glucose transporter; diabetes mellitus type; hypoglycemic agents (Cluster 23),2
-glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),signal transduction; insulin resistance; diabetes mellitus; models biological (Cluster 38),1
-heart failure; renal insufficiency chronic; diabetes mellitus type; sodium glucose (Cluster 17),appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),3
-heart failure; renal insufficiency chronic; diabetes mellitus type; sodium glucose (Cluster 17),diabetes mellitus type; hypoglycemic agents; sulfonylurea compounds; blood glucose (Cluster 2),2
-heart failure; renal insufficiency chronic; diabetes mellitus type; sodium glucose (Cluster 17),fatty liver disease; non alcoholic; rats wistar; high fat (Cluster 46),1
-heart failure; renal insufficiency chronic; diabetes mellitus type; sodium glucose (Cluster 17),glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),1
-heart failure; renal insufficiency chronic; diabetes mellitus type; sodium glucose (Cluster 17),heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),5
-heart failure; renal insufficiency chronic; diabetes mellitus type; sodium glucose (Cluster 17),sodium glucose transporter; glucagon like peptide; kidney tubules proximal; diabetes mellitus (Cluster 42),2
-heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),clinical trials topic; metabolic syndrome renal; cardiovascular diseases; insufficiency chronic (Cluster 20),1
-heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),1
-heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),glucagon like peptide; diabetes mellitus type; peptides hypoglycemic agents; drug overdose (Cluster 34),1
-heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),glucagon like peptide; diabetes mellitus type; receptor agonists; hypoglycemic agents (Cluster 28),2
-heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 31),1
-heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),glucagon like peptide; receptor agonists; diabetes mellitus type; sodium glucose (Cluster 19),7
-heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),1
-heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),glucose transporter inhibitors; diabetes mellitus type; dipeptidyl peptidase iv; insufficiency chronic (Cluster 33),3
-heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),heart failure; renal insufficiency chronic; diabetes mellitus type; sodium glucose (Cluster 17),15
-heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),like peptide receptor; sodium glucose transporter; diabetes mellitus type; hypoglycemic agents (Cluster 23),3
-heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),peptide receptor agonists; glucagon like peptide; diabetes mellitus type; hypoglycemic agents (Cluster 14),3
-heart failure; stroke volume; glucose transporter inhibitors; diabetes mellitus (Cluster 11),sodium glucose transporter; diabetes mellitus type; dipeptidyl peptidase; diabetic nephropathies (Cluster 21),5
-inhibitors angiotensin receptor; converting enzyme; cognitive dysfunction; antagonists dementia (Cluster 52),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 31),1
-insulin resistance; glucagon like peptide; receptor agonists; alcohol drinking (Cluster 32),appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),2
-insulin resistance; glucagon like peptide; receptor agonists; alcohol drinking (Cluster 32),glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),1
-insulin resistance; glucagon like peptide; receptor agonists; alcohol drinking (Cluster 32),proton pump inhibitors; protein structure quaternary; aging diet; glucagon like (Cluster 50),1
-insulin secreting; cystic fibrosis; pluripotent stem; growth hormone releasing (Cluster 13),diabetes mellitus type; disease models; sodium glucose transporter; motor activity (Cluster 47),1
-insulin secreting; cystic fibrosis; pluripotent stem; growth hormone releasing (Cluster 13),fatty liver disease; non alcoholic; rats wistar; high fat (Cluster 46),1
-insulin secreting; cystic fibrosis; pluripotent stem; growth hormone releasing (Cluster 13),glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),1
-insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),2
-insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),glucagon like peptide; bariatric surgery; fatty acid transport; african american (Cluster 37),2
-insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),glucagon like peptide; diabetes mellitus type; peptides hypoglycemic agents; drug overdose (Cluster 34),2
-insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),glucagon like peptide; diabetes mellitus type; receptor agonists; hypoglycemic agents (Cluster 28),1
-insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 31),1
-insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),insulin resistance; glucagon like peptide; receptor agonists; alcohol drinking (Cluster 32),1
-insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),insulin secreting; cystic fibrosis; pluripotent stem; growth hormone releasing (Cluster 13),1
-insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),like peptide receptor; sodium glucose transporter; diabetes mellitus type; hypoglycemic agents (Cluster 23),1
-insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),signal transduction; insulin resistance; diabetes mellitus; models biological (Cluster 38),1
-like peptide receptor; sodium glucose transporter; diabetes mellitus type; hypoglycemic agents (Cluster 23),glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),1
-like peptide receptor; sodium glucose transporter; diabetes mellitus type; hypoglycemic agents (Cluster 23),sodium glucose transporter; glucagon like peptide; kidney tubules proximal; diabetes mellitus (Cluster 42),2
-maternal nutritional physiological; diet western; tumor suppressor; neoplasm proteins (Cluster 24),blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 51),2
-maternal nutritional physiological; diet western; tumor suppressor; neoplasm proteins (Cluster 24),diabetes mellitus type; disease models; sodium glucose transporter; motor activity (Cluster 47),2
-maternal nutritional physiological; diet western; tumor suppressor; neoplasm proteins (Cluster 24),gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),2
-maternal nutritional physiological; diet western; tumor suppressor; neoplasm proteins (Cluster 24),glucagon like peptide; diabetes mellitus type; hypoglycemic agents; carotid artery diseases (Cluster 9),1
-maternal nutritional physiological; diet western; tumor suppressor; neoplasm proteins (Cluster 24),glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),1
-maternal nutritional physiological; diet western; tumor suppressor; neoplasm proteins (Cluster 24),glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),1
-maternal nutritional physiological; diet western; tumor suppressor; neoplasm proteins (Cluster 24),glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),1
-maternal nutritional physiological; diet western; tumor suppressor; neoplasm proteins (Cluster 24),proton pump inhibitors; protein structure quaternary; aging diet; glucagon like (Cluster 50),2
-memory disorders; alzheimer disease; body weight; hypoglycemic agents (Cluster 39),diabetes mellitus type; brain gut axis; hypoglycemic agents; gastrointestinal microbiome (Cluster 36),1
-memory disorders; alzheimer disease; body weight; hypoglycemic agents (Cluster 39),glucagon like peptide; receptor agonists; hypoglycemic agents; diabetes mellitus (Cluster 16),1
-peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),3
-peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 51),2
-peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),3
-peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),4
-peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),glucagon like peptide; insulin secretion; weight loss; diabetes mellitus (Cluster 41),1
-peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),1
-peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),2
-peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),1
-peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),memory disorders; alzheimer disease; body weight; hypoglycemic agents (Cluster 39),1
-peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),proton pump inhibitors; protein structure quaternary; aging diet; glucagon like (Cluster 50),1
-peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),sodium glucose transporter; glucagon like peptide; kidney tubules proximal; diabetes mellitus (Cluster 42),1
-peptide receptor agonists; glucagon like peptide; diabetes mellitus type; hypoglycemic agents (Cluster 14),glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),1
-peptide receptor agonists; glucagon like peptide; diabetes mellitus type; hypoglycemic agents (Cluster 14),glucagon like peptide; signal transduction; insulin resistance; fatty acids (Cluster 43),1
-proton pump inhibitors; protein structure quaternary; aging diet; glucagon like (Cluster 50),diabetes mellitus type; blood glucose; hypoglycemic agents; glucagon like (Cluster 25),1
-proton pump inhibitors; protein structure quaternary; aging diet; glucagon like (Cluster 50),fibroblast growth factors; progesterone receptors steroid; central nervous; gene expression regulation (Cluster 15),1
-proton pump inhibitors; protein structure quaternary; aging diet; glucagon like (Cluster 50),insulin resistance; glucagon like peptide; receptor agonists; alcohol drinking (Cluster 32),4
-proton pump inhibitors; protein structure quaternary; aging diet; glucagon like (Cluster 50),peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),1
-signal transduction; insulin resistance; diabetes mellitus; models biological (Cluster 38),blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 51),1
-signal transduction; insulin resistance; diabetes mellitus; models biological (Cluster 38),diabetes mellitus type; anti obesity agents; glucagon like peptide; differentiation factor (Cluster 3),1
-signal transduction; insulin resistance; diabetes mellitus; models biological (Cluster 38),diabetes mellitus type; hypoglycemic agents; sulfonylurea compounds; blood glucose (Cluster 2),2
-signal transduction; insulin resistance; diabetes mellitus; models biological (Cluster 38),fatty liver disease; non alcoholic; rats wistar; high fat (Cluster 46),1
-signal transduction; insulin resistance; diabetes mellitus; models biological (Cluster 38),gastric bypass; blood glucose; diabetes mellitus type; sulfonylurea compounds (Cluster 8),1
-signal transduction; insulin resistance; diabetes mellitus; models biological (Cluster 38),glucagon like peptide; high fat; body weight; diabetes mellitus (Cluster 45),1
-signal transduction; insulin resistance; diabetes mellitus; models biological (Cluster 38),insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),5
-sodium glucose transporter; diabetes mellitus type; dipeptidyl peptidase; diabetic nephropathies (Cluster 21),glucagon like peptide; receptor agonists; graft rejection; hematopoietic stem (Cluster 40),2
-sodium glucose transporter; diabetes mellitus type; dipeptidyl peptidase; diabetic nephropathies (Cluster 21),insulin secretion; binding protein; gene expression; brain barrier (Cluster 44),1
-sodium glucose transporter; diabetes mellitus type; dipeptidyl peptidase; diabetic nephropathies (Cluster 21),sodium glucose transporter; glucagon like peptide; kidney tubules proximal; diabetes mellitus (Cluster 42),10
-sodium glucose transporter; glucagon like peptide; kidney tubules proximal; diabetes mellitus (Cluster 42),glucagon like peptide; receptor agonists; diabetes mellitus type; sodium glucose (Cluster 19),3
-sodium glucose transporter; glucagon like peptide; kidney tubules proximal; diabetes mellitus (Cluster 42),glucagon like peptide; receptor agonists; hypoglycemic agents; diabetes mellitus (Cluster 16),1
-sodium glucose transporter; glucagon like peptide; kidney tubules proximal; diabetes mellitus (Cluster 42),insulin resistance; glucagon like peptide; receptor agonists; alcohol drinking (Cluster 32),1
-sodium glucose transporter; glucagon like peptide; kidney tubules proximal; diabetes mellitus (Cluster 42),like peptide receptor; sodium glucose transporter; diabetes mellitus type; hypoglycemic agents (Cluster 23),7
-sodium glucose transporter; glucagon like peptide; kidney tubules proximal; diabetes mellitus (Cluster 42),peptide hormones; insulin resistance; gastrointestinal microbiome; gastric bypass (Cluster 35),1
-sodium glucose transporter; glucagon like peptide; kidney tubules proximal; diabetes mellitus (Cluster 42),peptide receptor agonists; glucagon like peptide; diabetes mellitus type; hypoglycemic agents (Cluster 14),1
-sodium glucose transporter; glucagon like peptide; kidney tubules proximal; diabetes mellitus (Cluster 42),sodium glucose transporter; diabetes mellitus type; dipeptidyl peptidase; diabetic nephropathies (Cluster 21),22
-spinal cord injuries; diseases obesity abdominal; bile acids; therapy future treatments (Cluster 22),appetite body composition; vagus nerve stimulation; inflammation nanomedicine; agmatine peptides (Cluster 49),1
-spinal cord injuries; diseases obesity abdominal; bile acids; therapy future treatments (Cluster 22),fatty liver disease; non alcoholic; rats wistar; high fat (Cluster 46),1
-spinal cord injuries; diseases obesity abdominal; bile acids; therapy future treatments (Cluster 22),glucagon like peptide; receptor agonists; hypoglycemic agents; spinal cord (Cluster 5),1
-weight loss; body mass index; hypoglycemic agents; diabetes mellitus (Cluster 10),clinical trials topic; metabolic syndrome renal; cardiovascular diseases; insufficiency chronic (Cluster 20),1
-weight loss; body mass index; hypoglycemic agents; diabetes mellitus (Cluster 10),delivery health care; diabetic nephropathies; diabetes mellitus; hypoglycemic agents insulin (Cluster 30),1
-weight loss; body mass index; hypoglycemic agents; diabetes mellitus (Cluster 10),fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 18),2
-weight loss; body mass index; hypoglycemic agents; diabetes mellitus (Cluster 10),glucagon like peptide; bariatric surgery; fatty acid transport; african american (Cluster 37),1
-weight loss; body mass index; hypoglycemic agents; diabetes mellitus (Cluster 10),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 31),1
-weight loss; body mass index; hypoglycemic agents; diabetes mellitus (Cluster 10),like peptide receptor; sodium glucose transporter; diabetes mellitus type; hypoglycemic agents (Cluster 23),1
-weight loss; body mass index; hypoglycemic agents; diabetes mellitus (Cluster 10),signal transduction; insulin resistance; diabetes mellitus; models biological (Cluster 38),1
-weight loss; body mass index; hypoglycemic agents; diabetes mellitus (Cluster 10),sodium glucose transporter; diabetes mellitus type; dipeptidyl peptidase; diabetic nephropathies (Cluster 21),1
-weight loss; metabolic syndrome; natriuretic peptide brain; diseases diabetes (Cluster 6),anti obesity agents; gastric bypass; bariatric surgery; gastrointestinal microbiome (Cluster 27),1
-weight loss; metabolic syndrome; natriuretic peptide brain; diseases diabetes (Cluster 6),glucagon like peptide; diabetes mellitus type; peptides hypoglycemic agents; drug overdose (Cluster 34),1
-weight loss; metabolic syndrome; natriuretic peptide brain; diseases diabetes (Cluster 6),glucagon like peptide; diabetes mellitus type; receptor agonists; hypoglycemic agents (Cluster 28),1
-weight loss; metabolic syndrome; natriuretic peptide brain; diseases diabetes (Cluster 6),heart failure; renal insufficiency chronic; diabetes mellitus type; sodium glucose (Cluster 17),1
+blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 12 animal),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),2
+blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 12 animal),glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),2
+blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 12 animal),glucagon like peptide; receptor agonists; glucose cotransporter inhibitors; community care (Cluster 5 non_va),1
+blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 12 animal),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),2
+blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 12 animal),liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),1
+blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 12 animal),renal insufficiency chronic; liver diseases kidney; expression regulation neoplastic; gastric mucosa (Cluster 23 human),1
+blood glucose; insulin resistance; diabetes mellitus type; tolerance test (Cluster 7 human),diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),2
+blood glucose; insulin resistance; diabetes mellitus type; tolerance test (Cluster 7 human),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),8
+blood glucose; insulin resistance; diabetes mellitus type; tolerance test (Cluster 7 human),glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),1
+blood glucose; insulin resistance; diabetes mellitus type; tolerance test (Cluster 7 human),glucagon like peptide; receptor agonists; weight loss; anti obesity (Cluster 9 human),1
+blood glucose; insulin resistance; diabetes mellitus type; tolerance test (Cluster 7 human),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),1
+blood glucose; insulin resistance; diabetes mellitus type; tolerance test (Cluster 7 human),insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),8
+blood glucose; insulin resistance; diabetes mellitus type; tolerance test (Cluster 7 human),sodium glucose transporter; proton pump inhibitors; peptide yy; glucagon like (Cluster 9 animal),1
+blood glucose; insulin resistance; diabetes mellitus type; tolerance test (Cluster 7 human),weight loss; glucagon like peptide; blood glucose; vagus nerve (Cluster 4 animal),2
+blood glucose; insulin resistance; diabetes mellitus type; tolerance test (Cluster 7 human),weight loss; insulin resistance; growth differentiation factor; anti obesity (Cluster 4 clinical),2
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),1
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),diabetes mellitus type; sodium glucose transporter; cardiovascular diseases; heart failure (Cluster 6 human),6
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),6
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),1
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 4 human),2
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),glucagon like peptide; receptor agonists; fatty liver disease; obesity agents (Cluster 17 human),1
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),5
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),glucagon like peptide; receptor agonists; weight loss; anti obesity (Cluster 9 human),1
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),heart failure renal; insufficiency chronic; liver pancreas; stroke volume (Cluster 20 human),2
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),opioid use; heart failure; receptor agonists; glucagon like (Cluster 9 non_va),2
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),peptide receptor agonists; glucagon like peptide; type diabetes mellitus; sodium glucose (Cluster 6 non_va),2
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),sodium glucose transporter; diabetes mellitus type; cardiovascular diseases; like peptide (Cluster 13 human),2
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),2
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),sodium glucose transporter; rats wistar receptors; disease models; diabetes mellitus (Cluster 7 animal),1
+diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),weight loss; glucagon like peptide; receptor agonists; risk prediction (Cluster 4 non_va),2
+diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 12 animal),2
+diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),1
+diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),1
+diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),gene expression regulation; agents antioxidants; anti inflammatory; models biological (Cluster 8 animal),1
+diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),1
+diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),glucagon like peptide; receptor receptors; immunity innate; gastric inhibitory polypeptide (Cluster 6 animal),2
+diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),2
+diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),2
+diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),peptide receptor agonists; glucagon like peptide; type diabetes mellitus; sodium glucose (Cluster 6 non_va),1
+diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),sodium glucose transporter; proton pump inhibitors; peptide yy; glucagon like (Cluster 9 animal),2
+diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),weight loss; glucagon like peptide; blood glucose; vagus nerve (Cluster 4 animal),2
+diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),weight loss; insulin resistance; growth differentiation factor; anti obesity (Cluster 4 clinical),1
+diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),4
+diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),1
+diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),1
+diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),1
+diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),1
+diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),weight loss; glucagon like peptide; blood glucose; vagus nerve (Cluster 4 animal),1
+diabetes mellitus type; sodium glucose transporter; cardiovascular diseases; heart failure (Cluster 6 human),diabetes mellitus type; cardiovascular diseases; hypoglycemic agents; weight gain (Cluster 5 clinical),1
+diabetes mellitus type; sodium glucose transporter; cardiovascular diseases; heart failure (Cluster 6 human),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),2
+diabetes mellitus type; sodium glucose transporter; cardiovascular diseases; heart failure (Cluster 6 human),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),1
+diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),5
+diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),diabetes mellitus type; sodium glucose transporter; cardiovascular diseases; heart failure (Cluster 6 human),2
+diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),1
+diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),1
+diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),heart failure renal; insufficiency chronic; liver pancreas; stroke volume (Cluster 20 human),1
+diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),heart failure; fatty liver; cardiomyopathy hypertrophic; critical illness enteral (Cluster 22 human),1
+diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),1
+diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),type diabetes; whey protein; alzheimer disease; clinical practice (Cluster 8 non_va),1
+diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),4
+diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),1
+diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 19 human),1
+diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),2
+diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),1
+diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),1
+diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),1
+diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),renal insufficiency chronic; liver diseases kidney; expression regulation neoplastic; gastric mucosa (Cluster 23 human),1
+diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),1
+fatty liver disease; non alcoholic; memory disorders; mice inbred (Cluster 11 animal),diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),1
+fatty liver disease; non alcoholic; memory disorders; mice inbred (Cluster 11 animal),glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),2
+fatty liver disease; non alcoholic; memory disorders; mice inbred (Cluster 11 animal),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),1
+fatty liver disease; non alcoholic; memory disorders; mice inbred (Cluster 11 animal),liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),1
+fatty liver disease; non alcoholic; memory disorders; mice inbred (Cluster 11 animal),sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),1
+fatty liver; progesterone receptors; insulin secreting; like peptide (Cluster 15 human),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),1
+fatty liver; progesterone receptors; insulin secreting; like peptide (Cluster 15 human),fatty liver disease; non alcoholic; memory disorders; mice inbred (Cluster 11 animal),1
+fatty liver; progesterone receptors; insulin secreting; like peptide (Cluster 15 human),glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),1
+fatty liver; progesterone receptors; insulin secreting; like peptide (Cluster 15 human),glucagon like peptide; receptor receptors; immunity innate; gastric inhibitory polypeptide (Cluster 6 animal),1
+fatty liver; progesterone receptors; insulin secreting; like peptide (Cluster 15 human),insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),1
+fatty liver; progesterone receptors; insulin secreting; like peptide (Cluster 15 human),sodium glucose transporter; rats wistar receptors; disease models; diabetes mellitus (Cluster 7 animal),1
+gene expression regulation; agents antioxidants; anti inflammatory; models biological (Cluster 8 animal),diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),1
+gene expression regulation; agents antioxidants; anti inflammatory; models biological (Cluster 8 animal),diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),1
+gene expression regulation; agents antioxidants; anti inflammatory; models biological (Cluster 8 animal),fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 19 human),1
+gene expression regulation; agents antioxidants; anti inflammatory; models biological (Cluster 8 animal),fatty liver; progesterone receptors; insulin secreting; like peptide (Cluster 15 human),2
+gene expression regulation; agents antioxidants; anti inflammatory; models biological (Cluster 8 animal),glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),1
+gene expression regulation; agents antioxidants; anti inflammatory; models biological (Cluster 8 animal),liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),1
+gene expression regulation; agents antioxidants; anti inflammatory; models biological (Cluster 8 animal),sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),1
+genes tumor suppressor; diabetic nephropathies; gene expression; multiple sclerosis (Cluster 21 human),blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 12 animal),1
+genes tumor suppressor; diabetic nephropathies; gene expression; multiple sclerosis (Cluster 21 human),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),2
+genes tumor suppressor; diabetic nephropathies; gene expression; multiple sclerosis (Cluster 21 human),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),2
+genes tumor suppressor; diabetic nephropathies; gene expression; multiple sclerosis (Cluster 21 human),insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),1
+glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),1
+glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),diabetes mellitus type; sodium glucose transporter; cardiovascular diseases; heart failure (Cluster 6 human),1
+glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 4 human),1
+glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),glucagon like peptide; receptor agonists; weight loss; anti obesity (Cluster 9 human),1
+glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),1
+glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),glucagon like peptides; hypoglycemic agents; optic neuropathy; mellitus type (Cluster 18 human),1
+glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),heart failure renal; insufficiency chronic; liver pancreas; stroke volume (Cluster 20 human),2
+glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),opioid use; heart failure; receptor agonists; glucagon like (Cluster 9 non_va),1
+glucagon like peptide; hypoglycemic agents; diabetes mellitus type; receptor agonists (Cluster 8 clinical),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),1
+glucagon like peptide; hypoglycemic agents; diabetes mellitus type; receptor agonists (Cluster 8 clinical),glucagon like peptides; hypoglycemic agents; optic neuropathy; mellitus type (Cluster 18 human),1
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),blood glucose; insulin resistance; diabetes mellitus type; tolerance test (Cluster 7 human),1
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),1
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),7
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),diabetes mellitus type; sodium glucose transporter; cardiovascular diseases; heart failure (Cluster 6 human),9
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),fatty liver disease; non alcoholic; memory disorders; mice inbred (Cluster 11 animal),1
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),glucagon like peptide; receptor agonist; type diabetes; mineral density (Cluster 2 non_va),1
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),1
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 4 human),4
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),glucagon like peptide; receptor agonists; fatty liver disease; obesity agents (Cluster 17 human),2
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),9
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),glucagon like peptide; receptor agonists; weight loss; anti obesity (Cluster 9 human),2
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),glucagon like peptides; hypoglycemic agents; optic neuropathy; mellitus type (Cluster 18 human),1
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),heart failure; fatty liver; cardiomyopathy hypertrophic; critical illness enteral (Cluster 22 human),1
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),metabolic syndrome renal; cardiovascular diseases; insufficiency chronic; mass screening (Cluster 16 human),1
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),sodium glucose transporter; diabetes mellitus type; cardiovascular diseases; like peptide (Cluster 13 human),2
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),5
+glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),weight loss; glucagon like peptide; receptor agonists; risk prediction (Cluster 4 non_va),1
+glucagon like peptide; peptides hypoglycemic agents; diabetes mellitus type; drug overdose (Cluster 24 human),heart failure; natriuretic peptide brain; metabolic syndrome; bone density (Cluster 6 clinical),1
+glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),2
+glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),fatty liver disease; non alcoholic; memory disorders; mice inbred (Cluster 11 animal),1
+glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),1
+glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),4
+glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),1
+glucagon like peptide; receptor agonists; fatty liver disease; obesity agents (Cluster 17 human),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),1
+glucagon like peptide; receptor agonists; fatty liver disease; obesity agents (Cluster 17 human),glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),1
+glucagon like peptide; receptor agonists; fatty liver disease; obesity agents (Cluster 17 human),glucagon like peptide; hypoglycemic agents; diabetes mellitus type; receptor agonists (Cluster 8 clinical),1
+glucagon like peptide; receptor agonists; fatty liver disease; obesity agents (Cluster 17 human),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),2
+glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),2
+glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),1
+glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),glucagon like peptide; receptor agonist; type diabetes; mineral density (Cluster 2 non_va),1
+glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),2
+glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),glucagon like peptides; hypoglycemic agents; optic neuropathy; mellitus type (Cluster 18 human),1
+glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),heart failure; natriuretic peptide brain; metabolic syndrome; bone density (Cluster 6 clinical),1
+glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),peptide receptor agonists; glucagon like peptide; type diabetes mellitus; sodium glucose (Cluster 6 non_va),1
+glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),sodium glucose transporter; diabetes mellitus type; cardiovascular diseases; like peptide (Cluster 13 human),1
+glucagon like peptide; receptor agonists; weight loss; anti obesity (Cluster 9 human),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),1
+glucagon like peptide; receptor agonists; weight loss; anti obesity (Cluster 9 human),insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),1
+glucagon like peptide; receptor agonists; weight loss; anti obesity (Cluster 9 human),weight loss; glucagon like peptide; blood glucose; vagus nerve (Cluster 4 animal),1
+glucagon like peptide; receptor agonists; weight loss; anti obesity (Cluster 9 human),weight loss; insulin resistance; growth differentiation factor; anti obesity (Cluster 4 clinical),1
+glucagon like peptide; receptor receptors; immunity innate; gastric inhibitory polypeptide (Cluster 6 animal),diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),3
+glucagon like peptide; receptor receptors; immunity innate; gastric inhibitory polypeptide (Cluster 6 animal),diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),1
+glucagon like peptide; receptor receptors; immunity innate; gastric inhibitory polypeptide (Cluster 6 animal),fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 19 human),1
+glucagon like peptide; receptor receptors; immunity innate; gastric inhibitory polypeptide (Cluster 6 animal),glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),3
+glucagon like peptide; receptor receptors; immunity innate; gastric inhibitory polypeptide (Cluster 6 animal),glucagon like peptide; receptor agonists; fatty liver disease; obesity agents (Cluster 17 human),1
+glucagon like peptide; receptor receptors; immunity innate; gastric inhibitory polypeptide (Cluster 6 animal),glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),2
+glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),3
+glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 4 human),1
+glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),1
+glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),renal insufficiency chronic; liver diseases kidney; expression regulation neoplastic; gastric mucosa (Cluster 23 human),2
+glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),1
+glucagon like; adipose tissue; bariatric surgery; protein structure (Cluster 13 animal),fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 19 human),1
+glucagon like; adipose tissue; bariatric surgery; protein structure (Cluster 13 animal),glucagon like peptide; receptor agonists; glucose cotransporter inhibitors; community care (Cluster 5 non_va),1
+glucagon like; adipose tissue; bariatric surgery; protein structure (Cluster 13 animal),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),1
+glucagon like; adipose tissue; bariatric surgery; protein structure (Cluster 13 animal),liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),1
+glucagon like; adipose tissue; bariatric surgery; protein structure (Cluster 13 animal),renal insufficiency chronic; liver diseases kidney; expression regulation neoplastic; gastric mucosa (Cluster 23 human),2
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),chronic kidney disease; glp receptor agonists; safety efficacy; type diabetes (Cluster 7 non_va),3
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),4
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),diabetes mellitus type; sodium glucose transporter; cardiovascular diseases; heart failure (Cluster 6 human),8
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),3
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),1
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),glucagon like peptide; receptor agonist; type diabetes; mineral density (Cluster 2 non_va),2
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 4 human),2
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),glucagon like peptide; receptor agonists; fatty liver disease; obesity agents (Cluster 17 human),1
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),9
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),heart failure renal; insufficiency chronic; liver pancreas; stroke volume (Cluster 20 human),1
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),heart failure; fatty liver; cardiomyopathy hypertrophic; critical illness enteral (Cluster 22 human),2
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),metabolic syndrome renal; cardiovascular diseases; insufficiency chronic; mass screening (Cluster 16 human),3
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),opioid use; heart failure; receptor agonists; glucagon like (Cluster 9 non_va),4
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),sodium glucose transporter; diabetes mellitus type; cardiovascular diseases; like peptide (Cluster 13 human),2
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),11
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),type diabetes; whey protein; alzheimer disease; clinical practice (Cluster 8 non_va),2
+glucose transporter inhibitors; heart failure; renal insufficiency chronic; diabetes mellitus type (Cluster 7 clinical),weight loss; glucagon like peptide; receptor agonists; risk prediction (Cluster 4 non_va),5
+heart failure renal; insufficiency chronic; liver pancreas; stroke volume (Cluster 20 human),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),1
+heart failure renal; insufficiency chronic; liver pancreas; stroke volume (Cluster 20 human),heart failure; natriuretic peptide brain; metabolic syndrome; bone density (Cluster 6 clinical),2
+heart failure; fatty liver; cardiomyopathy hypertrophic; critical illness enteral (Cluster 22 human),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),1
+heart failure; fatty liver; cardiomyopathy hypertrophic; critical illness enteral (Cluster 22 human),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),1
+heart failure; fatty liver; cardiomyopathy hypertrophic; critical illness enteral (Cluster 22 human),glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),1
+heart failure; male middle aged; enzyme inhibitors; method drug (Cluster 10 clinical),glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),1
+heart failure; male middle aged; enzyme inhibitors; method drug (Cluster 10 clinical),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),1
+heart failure; male middle aged; enzyme inhibitors; method drug (Cluster 10 clinical),heart failure renal; insufficiency chronic; liver pancreas; stroke volume (Cluster 20 human),1
+heart failure; male middle aged; enzyme inhibitors; method drug (Cluster 10 clinical),metabolic syndrome renal; cardiovascular diseases; insufficiency chronic; mass screening (Cluster 16 human),1
+heart failure; male middle aged; enzyme inhibitors; method drug (Cluster 10 clinical),sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),2
+heart failure; male middle aged; enzyme inhibitors; method drug (Cluster 10 clinical),weight loss; glucagon like peptide; receptor agonists; risk prediction (Cluster 4 non_va),2
+heart failure; natriuretic peptide brain; metabolic syndrome; bone density (Cluster 6 clinical),heart failure renal; insufficiency chronic; liver pancreas; stroke volume (Cluster 20 human),2
+heart failure; natriuretic peptide brain; metabolic syndrome; bone density (Cluster 6 clinical),weight loss obesity; bariatric surgery; anti obesity agents; diabetes mellitus (Cluster 12 human),1
+insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),blood glucose; insulin resistance; diabetes mellitus type; tolerance test (Cluster 7 human),1
+insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),diabetes mellitus type; glucagon like peptide; hypoglycemic agents; receptor agonists (Cluster 1 human),1
+insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),fatty liver disease; non alcoholic; diabetes mellitus; like peptide (Cluster 19 human),1
+insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),3
+insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),glucagon like peptide; receptor agonists; weight loss; anti obesity (Cluster 9 human),2
+insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),3
+insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),sodium glucose transporter; rats wistar receptors; disease models; diabetes mellitus (Cluster 7 animal),1
+insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),weight loss obesity; bariatric surgery; anti obesity agents; diabetes mellitus (Cluster 12 human),1
+liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),1
+liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),2
+liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),fatty liver disease; non alcoholic; memory disorders; mice inbred (Cluster 11 animal),4
+liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),glp receptor agonist; steatotic liver disease; metabolic dysfunction associated; heart failure (Cluster 1 non_va),1
+liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),1
+liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),glucagon like peptide; receptor receptors; immunity innate; gastric inhibitory polypeptide (Cluster 6 animal),2
+liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),4
+liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),weight loss; glucagon like peptide; blood glucose; vagus nerve (Cluster 4 animal),2
+medication adherence; diabetes mellitus type; glucagon like; blood glucose (Cluster 9 clinical),fatty liver disease; non alcoholic; memory disorders; mice inbred (Cluster 11 animal),1
+mesenchymal stem; healing genetic therapy; alternative splicing; agmatine peptides (Cluster 5 animal),blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 12 animal),1
+mesenchymal stem; healing genetic therapy; alternative splicing; agmatine peptides (Cluster 5 animal),diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),1
+mesenchymal stem; healing genetic therapy; alternative splicing; agmatine peptides (Cluster 5 animal),fatty liver; progesterone receptors; insulin secreting; like peptide (Cluster 15 human),2
+mesenchymal stem; healing genetic therapy; alternative splicing; agmatine peptides (Cluster 5 animal),glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),1
+mesenchymal stem; healing genetic therapy; alternative splicing; agmatine peptides (Cluster 5 animal),liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),8
+mesenchymal stem; healing genetic therapy; alternative splicing; agmatine peptides (Cluster 5 animal),sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),1
+mesenchymal stem; healing genetic therapy; alternative splicing; agmatine peptides (Cluster 5 animal),sodium glucose transporter; rats wistar receptors; disease models; diabetes mellitus (Cluster 7 animal),1
+metabolic syndrome renal; cardiovascular diseases; insufficiency chronic; mass screening (Cluster 16 human),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),2
+metabolic syndrome renal; cardiovascular diseases; insufficiency chronic; mass screening (Cluster 16 human),glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),1
+metabolic syndrome renal; cardiovascular diseases; insufficiency chronic; mass screening (Cluster 16 human),glucagon like peptide; hypoglycemic agents; diabetes mellitus type; receptor agonists (Cluster 8 clinical),1
+metabolic syndrome renal; cardiovascular diseases; insufficiency chronic; mass screening (Cluster 16 human),glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),1
+metabolic syndrome renal; cardiovascular diseases; insufficiency chronic; mass screening (Cluster 16 human),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),1
+metabolic syndrome renal; cardiovascular diseases; insufficiency chronic; mass screening (Cluster 16 human),weight loss; insulin resistance; growth differentiation factor; anti obesity (Cluster 4 clinical),1
+proton pump inhibitors; regulation stress physiological; aging apoptosis; gastric acid (Cluster 10 animal),blood glucose; insulin resistance; diabetes mellitus type; tolerance test (Cluster 7 human),1
+proton pump inhibitors; regulation stress physiological; aging apoptosis; gastric acid (Cluster 10 animal),glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),2
+proton pump inhibitors; regulation stress physiological; aging apoptosis; gastric acid (Cluster 10 animal),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 4 human),1
+proton pump inhibitors; regulation stress physiological; aging apoptosis; gastric acid (Cluster 10 animal),liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),3
+proton pump inhibitors; regulation stress physiological; aging apoptosis; gastric acid (Cluster 10 animal),renal insufficiency chronic; liver diseases kidney; expression regulation neoplastic; gastric mucosa (Cluster 23 human),1
+renal insufficiency chronic; liver diseases kidney; expression regulation neoplastic; gastric mucosa (Cluster 23 human),blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 12 animal),1
+renal insufficiency chronic; liver diseases kidney; expression regulation neoplastic; gastric mucosa (Cluster 23 human),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),1
+renal insufficiency chronic; liver diseases kidney; expression regulation neoplastic; gastric mucosa (Cluster 23 human),glucagon like peptide; receptor receptors; immunity innate; gastric inhibitory polypeptide (Cluster 6 animal),1
+signal transduction; body composition; gastric inhibitory polypeptide; absorptiometry photon (Cluster 14 human),blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 12 animal),1
+signal transduction; body composition; gastric inhibitory polypeptide; absorptiometry photon (Cluster 14 human),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),1
+signal transduction; body composition; gastric inhibitory polypeptide; absorptiometry photon (Cluster 14 human),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),1
+signal transduction; body composition; gastric inhibitory polypeptide; absorptiometry photon (Cluster 14 human),fatty liver disease; non alcoholic; memory disorders; mice inbred (Cluster 11 animal),1
+signal transduction; body composition; gastric inhibitory polypeptide; absorptiometry photon (Cluster 14 human),glucagon like peptide; hypoglycemic agents; diabetes mellitus type; receptor agonists (Cluster 8 clinical),1
+signal transduction; body composition; gastric inhibitory polypeptide; absorptiometry photon (Cluster 14 human),glucagon like peptide; receptor agonist; type diabetes; mineral density (Cluster 2 non_va),1
+signal transduction; body composition; gastric inhibitory polypeptide; absorptiometry photon (Cluster 14 human),glucagon like peptide; receptor agonists; diabetes mellitus type; hypoglycemic agents (Cluster 4 human),1
+signal transduction; body composition; gastric inhibitory polypeptide; absorptiometry photon (Cluster 14 human),glucagon like peptide; receptor receptors; immunity innate; gastric inhibitory polypeptide (Cluster 6 animal),1
+sodium glucose transporter; diabetes mellitus type; cardiovascular diseases; like peptide (Cluster 13 human),insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),2
+sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),1
+sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),1
+sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),10
+sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),insulin secretion; glucagon like peptide; diabetes mellitus type; signal transduction (Cluster 1 animal),2
+sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),medication adherence; diabetes mellitus type; glucagon like; blood glucose (Cluster 9 clinical),1
+sodium glucose transporter; proton pump inhibitors; peptide yy; glucagon like (Cluster 9 animal),blood brain barrier; glucagon like peptide; adenylate cyclase activating; peptidase iv (Cluster 12 animal),1
+sodium glucose transporter; proton pump inhibitors; peptide yy; glucagon like (Cluster 9 animal),diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),2
+sodium glucose transporter; proton pump inhibitors; peptide yy; glucagon like (Cluster 9 animal),glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),1
+sodium glucose transporter; proton pump inhibitors; peptide yy; glucagon like (Cluster 9 animal),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),2
+sodium glucose transporter; proton pump inhibitors; peptide yy; glucagon like (Cluster 9 animal),liver diseases alcoholic; gastrointestinal microbiome; alcohol drinking; parkinson disease (Cluster 10 human),2
+sodium glucose transporter; proton pump inhibitors; peptide yy; glucagon like (Cluster 9 animal),sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),1
+sodium glucose transporter; proton pump inhibitors; peptide yy; glucagon like (Cluster 9 animal),weight loss; glucagon like peptide; blood glucose; vagus nerve (Cluster 4 animal),1
+sodium glucose transporter; rats wistar receptors; disease models; diabetes mellitus (Cluster 7 animal),diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),1
+sodium glucose transporter; rats wistar receptors; disease models; diabetes mellitus (Cluster 7 animal),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),1
+sodium glucose transporter; rats wistar receptors; disease models; diabetes mellitus (Cluster 7 animal),fatty liver disease; non alcoholic; memory disorders; mice inbred (Cluster 11 animal),2
+sodium glucose transporter; rats wistar receptors; disease models; diabetes mellitus (Cluster 7 animal),glp receptor agonist; steatotic liver disease; metabolic dysfunction associated; heart failure (Cluster 1 non_va),2
+sodium glucose transporter; rats wistar receptors; disease models; diabetes mellitus (Cluster 7 animal),glucagon like peptide; receptor agonists; diabetes mellitus type; dipeptidyl peptidase (Cluster 5 human),4
+sodium glucose transporter; rats wistar receptors; disease models; diabetes mellitus (Cluster 7 animal),glucagon like peptide; receptor receptors; immunity innate; gastric inhibitory polypeptide (Cluster 6 animal),1
+sodium glucose transporter; rats wistar receptors; disease models; diabetes mellitus (Cluster 7 animal),glucagon like peptide; sodium glucose transporter; mice inbred; disease models (Cluster 2 animal),3
+sodium glucose transporter; rats wistar receptors; disease models; diabetes mellitus (Cluster 7 animal),sodium glucose transporter; diabetes mellitus type; renal insufficiency chronic; dipeptidyl peptidase (Cluster 2 human),3
+spinal cord; practice guidelines; health care; fatty liver (Cluster 11 human),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),1
+spinal cord; practice guidelines; health care; fatty liver (Cluster 11 human),glucagon like peptide; heart failure; hypoglycemic agents; receptor agonists (Cluster 3 clinical),1
+spinal cord; practice guidelines; health care; fatty liver (Cluster 11 human),glucagon like peptide; hypoglycemic agents; diabetes mellitus type; receptor agonists (Cluster 8 clinical),2
+spinal cord; practice guidelines; health care; fatty liver (Cluster 11 human),glucagon like peptide; receptor receptors; immunity innate; gastric inhibitory polypeptide (Cluster 6 animal),1
+spinal cord; practice guidelines; health care; fatty liver (Cluster 11 human),weight loss; insulin resistance; growth differentiation factor; anti obesity (Cluster 4 clinical),2
+weight loss obesity; bariatric surgery; anti obesity agents; diabetes mellitus (Cluster 12 human),diabetes mellitus type; sulfonylurea compounds; blood glucose; hypoglycemic agents (Cluster 1 clinical),1
+weight loss obesity; bariatric surgery; anti obesity agents; diabetes mellitus (Cluster 12 human),diet high fat; appetite body composition; non alcoholic; brain barrier (Cluster 3 animal),1
+weight loss obesity; bariatric surgery; anti obesity agents; diabetes mellitus (Cluster 12 human),glucagon like peptide; hypoglycemic agents; diabetes mellitus; body composition (Cluster 2 clinical),2
+weight loss obesity; bariatric surgery; anti obesity agents; diabetes mellitus (Cluster 12 human),glucagon like peptide; receptor agonists; weight loss; anti obesity (Cluster 9 human),1
+weight loss obesity; bariatric surgery; anti obesity agents; diabetes mellitus (Cluster 12 human),weight loss; glucagon like peptide; blood glucose; vagus nerve (Cluster 4 animal),2
+weight loss obesity; bariatric surgery; anti obesity agents; diabetes mellitus (Cluster 12 human),weight loss; insulin resistance; growth differentiation factor; anti obesity (Cluster 4 clinical),1
+weight loss; glucagon like peptide; blood glucose; vagus nerve (Cluster 4 animal),diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),1
+weight loss; glucagon like peptide; blood glucose; vagus nerve (Cluster 4 animal),glucagon like peptide; receptor agonists; sodium glucose; transporter inhibitors (Cluster 3 human),1
+weight loss; insulin resistance; growth differentiation factor; anti obesity (Cluster 4 clinical),blood glucose; insulin resistance; diabetes mellitus type; tolerance test (Cluster 7 human),1
+weight loss; insulin resistance; growth differentiation factor; anti obesity (Cluster 4 clinical),diabetes mellitus type; dipeptidyl peptidase; blood glucose; energy metabolism (Cluster 8 human),1
+weight loss; insulin resistance; growth differentiation factor; anti obesity (Cluster 4 clinical),glucagon like peptide; receptor agonists; weight loss; anti obesity (Cluster 9 human),3
+weight loss; insulin resistance; growth differentiation factor; anti obesity (Cluster 4 clinical),heart failure renal; insufficiency chronic; liver pancreas; stroke volume (Cluster 20 human),1
+weight loss; insulin resistance; growth differentiation factor; anti obesity (Cluster 4 clinical),heart failure; fatty liver; cardiomyopathy hypertrophic; critical illness enteral (Cluster 22 human),1
+weight loss; insulin resistance; growth differentiation factor; anti obesity (Cluster 4 clinical),spinal cord; practice guidelines; health care; fatty liver (Cluster 11 human),3
